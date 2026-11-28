@@ -53,9 +53,15 @@ static inline std::string formatShortDateTime(time_t time)
 		return {};
 #endif
 	std::string s(256, '\0');
+#ifdef __SWITCH__
+	// newlib has no locale data so %x is always the ambiguous US format (mm/dd/yy).
+	// Use the unambiguous ISO 8601 format instead.
+	s.resize(strftime(s.data(), s.size(), "%Y-%m-%d %H:%M:%S", &t));
+#else
 	// %x The preferred date representation for the current locale without the time (posix: %m/%d/%y)
 	// %X same for the time (posix: %H:%M:%S)
 	s.resize(strftime(s.data(), s.size(), "%x %X", &t));
+#endif
 	return s;
 }
 
