@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: flycast\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-22 12:49+0100\n"
-"PO-Revision-Date: 2026-06-13 13:06\n"
+"PO-Revision-Date: 2026-11-28 04:11\n"
 "Last-Translator: \n"
 "Language: ko_KR\n"
 "MIME-Version: 1.0\n"
@@ -20,2943 +20,2946 @@ msgstr ""
 #: core/achievements/achievements.cpp:379
 #, c-format
 msgid "User %s authenticated"
-msgstr ""
+msgstr "사용자 %s 인증 완료"
 
 #: core/achievements/achievements.cpp:395
 msgid "RetroAchievements authentication failed"
-msgstr ""
+msgstr "RetroAchievements 인증에 실패했습니다"
 
 #: core/achievements/achievements.cpp:430
 msgid "No user token returned"
-msgstr ""
+msgstr "사용자 토큰을 받지 못했습니다"
 
 #: core/achievements/achievements.cpp:582
 msgid "RetroAchievements disconnected"
-msgstr ""
+msgstr "RetroAchievements 연결이 끊어졌습니다"
 
 #: core/achievements/achievements.cpp:586
 msgid "RetroAchievements reconnected"
-msgstr ""
+msgstr "RetroAchievements에 다시 연결되었습니다"
 
 #: core/achievements/achievements.cpp:616
 #, c-format
 msgid "Achievement %s unlocked!"
-msgstr ""
+msgstr "업적 달성: %s"
 
 #: core/achievements/achievements.cpp:656
 #, c-format
 msgid "Leaderboard %s started"
-msgstr ""
+msgstr "순위표 도전 시작: %s"
 
 #: core/achievements/achievements.cpp:663
 #, c-format
 msgid "Leaderboard %s failed"
-msgstr ""
+msgstr "순위표 도전 실패: %s"
 
 #: core/achievements/achievements.cpp:670
 #, c-format
 msgid "Leaderboard %s submitted"
-msgstr ""
+msgstr "순위표 기록 제출: %s"
 
 #: core/achievements/achievements.cpp:695
 #, c-format
 msgid "Mastered %s"
-msgstr ""
+msgstr "%s 마스터 달성"
 
 #: core/achievements/achievements.cpp:695
 #, c-format
 msgid "Completed %s"
-msgstr ""
+msgstr "%s 완료"
 
 #: core/achievements/achievements.cpp:698
 #, c-format
 msgid "%d achievements, %d points"
-msgstr ""
+msgstr "업적 %d개, %d포인트"
 
 #: core/achievements/achievements.cpp:946
 #, c-format
 msgid "You have %d of %d achievements unlocked."
-msgstr ""
+msgstr "업적 %d개를 달성했습니다 (전체 %d개)."
 
 #: core/achievements/achievements.cpp:948
 msgid "This game has no achievements."
-msgstr ""
+msgstr "이 게임에는 업적이 없습니다."
 
 #: core/achievements/achievements.cpp:953 core/ui/settings_general.cpp:413
 #: core/ui/gui_achievements.cpp:304
 msgid "Hardcore Mode"
-msgstr ""
+msgstr "하드코어 모드"
 
 #: core/achievements/achievements.cpp:984
 msgid "Hardcore mode disabled"
-msgstr ""
+msgstr "하드코어 모드가 해제되었습니다"
 
 #: core/achievements/achievements.cpp:984
 msgid "Unrecognized media inserted"
-msgstr ""
+msgstr "인식할 수 없는 미디어가 삽입되었습니다"
 
 #: core/achievements/achievements.cpp:991
 msgid "Media change failed"
-msgstr ""
+msgstr "미디어 교체에 실패했습니다"
 
 #: core/sdl/dreamconn.cpp:160
 #, c-format
 msgid "WARNING: DreamConn disconnected from port %c"
-msgstr ""
+msgstr "경고: 포트 %c에서 DreamConn 연결이 끊어졌습니다"
 
 #: core/sdl/dreampicoport.cpp:1613 core/ui/settings_controls.cpp:197
 msgid "DPad2 Up"
-msgstr ""
+msgstr "방향키2 위"
 
 #: core/sdl/dreampicoport.cpp:1614 core/ui/settings_controls.cpp:198
 msgid "DPad2 Down"
-msgstr ""
+msgstr "방향키2 아래"
 
 #: core/sdl/dreampicoport.cpp:1615 core/ui/settings_controls.cpp:199
 msgid "DPad2 Left"
-msgstr ""
+msgstr "방향키2 왼쪽"
 
 #: core/sdl/dreampicoport.cpp:1616 core/ui/settings_controls.cpp:200
 msgid "DPad2 Right"
-msgstr ""
+msgstr "방향키2 오른쪽"
 
 #: core/sdl/dreampicoport.cpp:1619
 msgid "VMU1 A"
-msgstr ""
+msgstr "VMU1 A"
 
 #: core/sdl/dreampicoport.cpp:1620
 msgid "VMU1 B"
-msgstr ""
+msgstr "VMU1 B"
 
 #: core/sdl/dreampicoport.cpp:1621
 msgid "VMU1 Up"
-msgstr ""
+msgstr "VMU1 위"
 
 #: core/sdl/dreampicoport.cpp:1622
 msgid "VMU1 Down"
-msgstr ""
+msgstr "VMU1 아래"
 
 #: core/sdl/dreampicoport.cpp:1623
 msgid "VMU1 Left"
-msgstr ""
+msgstr "VMU1 왼쪽"
 
 #: core/sdl/dreampicoport.cpp:1624
 msgid "VMU1 Right"
-msgstr ""
+msgstr "VMU1 오른쪽"
 
 #: core/sdl/dreamlink.cpp:87
 msgid "Connected"
-msgstr ""
+msgstr "연결됨"
 
 #: core/sdl/dreamlink.cpp:87
 msgid "Disconnected"
-msgstr ""
+msgstr "연결 끊김"
 
 #: core/sdl/sdl_gamepad.cpp:549
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:95
 msgid "Back"
-msgstr ""
+msgstr "Back"
 
 #: core/sdl/sdl_gamepad.cpp:550
 msgid "Guide"
-msgstr ""
+msgstr "Guide"
 
 #: core/sdl/sdl_gamepad.cpp:551 core/ui/settings_controls.cpp:218
 #: core/ui/settings_controls.cpp:274
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:131
 msgid "Start"
-msgstr ""
+msgstr "Start"
 
 #: core/sdl/sdl_gamepad.cpp:556 core/sdl/sdl_gamepad.cpp:589
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:97
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:351
 msgid "DPad Up"
-msgstr ""
+msgstr "방향키 위"
 
 #: core/sdl/sdl_gamepad.cpp:557 core/sdl/sdl_gamepad.cpp:593
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:99
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:353
 msgid "DPad Down"
-msgstr ""
+msgstr "방향키 아래"
 
 #: core/sdl/sdl_gamepad.cpp:558 core/sdl/sdl_gamepad.cpp:597
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:101
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:355
 msgid "DPad Left"
-msgstr ""
+msgstr "방향키 왼쪽"
 
 #: core/sdl/sdl_gamepad.cpp:559 core/sdl/sdl_gamepad.cpp:601
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:103
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:357
 msgid "DPad Right"
-msgstr ""
+msgstr "방향키 오른쪽"
 
 #: core/sdl/sdl_gamepad.cpp:560
 msgid "Misc"
-msgstr ""
+msgstr "기타"
 
 #: core/sdl/sdl_gamepad.cpp:561
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:379
 msgid "Paddle 1"
-msgstr ""
+msgstr "패들 1"
 
 #: core/sdl/sdl_gamepad.cpp:562
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:381
 msgid "Paddle 2"
-msgstr ""
+msgstr "패들 2"
 
 #: core/sdl/sdl_gamepad.cpp:563
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:383
 msgid "Paddle 3"
-msgstr ""
+msgstr "패들 3"
 
 #: core/sdl/sdl_gamepad.cpp:564
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:385
 msgid "Paddle 4"
-msgstr ""
+msgstr "패들 4"
 
 #: core/sdl/sdl_gamepad.cpp:565
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:387
 msgid "Touchpad"
-msgstr ""
+msgstr "터치패드"
 
 #: core/sdl/sdl_gamepad.cpp:624
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:405
 msgid "Left Stick X"
-msgstr ""
+msgstr "왼쪽 스틱 X"
 
 #: core/sdl/sdl_gamepad.cpp:625
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:407
 msgid "Left Stick Y"
-msgstr ""
+msgstr "왼쪽 스틱 Y"
 
 #: core/sdl/sdl_gamepad.cpp:626
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:409
 msgid "Right Stick X"
-msgstr ""
+msgstr "오른쪽 스틱 X"
 
 #: core/sdl/sdl_gamepad.cpp:627
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:411
 msgid "Right Stick Y"
-msgstr ""
+msgstr "오른쪽 스틱 Y"
 
 #: core/sdl/sdl_gamepad.cpp:706
 msgid "Default Mouse"
-msgstr ""
+msgstr "기본 마우스"
 
 #: core/sdl/sdl_gamepad.cpp:708
 #, c-format
 msgid "Mouse %d"
-msgstr ""
+msgstr "마우스 %d"
 
 #: core/sdl/sdl.cpp:928 core/windows/winmain.cpp:376
 msgid "Flycast Error"
-msgstr ""
+msgstr "Flycast 오류"
 
 #: core/audio/audiobackend_null.cpp:12
 msgid "No Audio"
-msgstr ""
+msgstr "오디오 없음"
 
 #: core/audio/audiobackend_oboe.cpp:81
 msgid "Automatic AAudio / OpenSL selection"
-msgstr ""
+msgstr "AAudio / OpenSL 자동 선택"
 
 #: core/oslib/oslib.cpp:354
 msgid "Can't find Pictures library"
-msgstr ""
+msgstr "사진 라이브러리를 찾을 수 없습니다"
 
 #: core/oslib/storage.cpp:79
 #, c-format
 msgid "Can't read directory %s"
-msgstr ""
+msgstr "디렉터리를 읽을 수 없습니다: %s"
 
 #: core/oslib/storage.cpp:213
 #, c-format
 msgid "Cannot stat %s"
-msgstr ""
+msgstr "파일 정보를 가져올 수 없습니다: %s"
 
 #: core/oslib/storage.cpp:234
 #, c-format
 msgid "Invalid device %s"
-msgstr ""
+msgstr "잘못된 장치: %s"
 
 #: core/oslib/storage.cpp:258
 #, c-format
 msgid "Cannot get attributes of %s"
-msgstr ""
+msgstr "속성을 가져올 수 없습니다: %s"
 
 #: core/oslib/storage.cpp:265
 #, c-format
 msgid "Invalid file name %s"
-msgstr ""
+msgstr "잘못된 파일 이름: %s"
 
 #: core/imgread/common.cpp:97
 msgid "Unknown disk format"
-msgstr ""
+msgstr "알 수 없는 디스크 형식입니다"
 
 #: core/imgread/common.cpp:372 core/emulator.cpp:623
 msgid "This media cannot be loaded"
-msgstr ""
+msgstr "이 미디어는 불러올 수 없습니다"
 
 #: core/imgread/cue.cpp:57
 #, c-format
 msgid "Cannot open CUE file %s"
-msgstr ""
+msgstr "CUE 파일을 열 수 없습니다: %s"
 
 #: core/imgread/cue.cpp:68
 msgid "CUE parse error: CUE file too big"
-msgstr ""
+msgstr "CUE 분석 오류: CUE 파일이 너무 큽니다"
 
 #: core/imgread/cue.cpp:179 core/imgread/cue.cpp:202 core/imgread/cue.cpp:206
 #: core/imgread/cue.cpp:247 core/imgread/cue.cpp:263 core/imgread/cue.cpp:275
 #: core/imgread/cue.cpp:279 core/imgread/cue.cpp:283 core/imgread/cue.cpp:287
 msgid "Invalid CUE file"
-msgstr ""
+msgstr "잘못된 CUE 파일입니다"
 
 #: core/imgread/cue.cpp:184
 #, c-format
 msgid "CUE file: cannot open track %s"
-msgstr ""
+msgstr "CUE 파일: 트랙을 열 수 없습니다: %s"
 
 #: core/imgread/cue.cpp:211
 #, c-format
 msgid "CUE file: track has unknown sector type: %s"
-msgstr ""
+msgstr "CUE 파일: 트랙의 섹터 형식을 알 수 없습니다: %s"
 
 #: core/imgread/cue.cpp:260
 msgid "CUE parse error: failed to parse or invalid file with 0 tracks"
-msgstr ""
+msgstr "CUE 분석 오류: 분석에 실패했거나 트랙이 없는 잘못된 파일입니다"
 
 #: core/imgread/cue.cpp:272
 msgid "CUE parse error: less than 3 tracks"
-msgstr ""
+msgstr "CUE 분석 오류: 트랙이 3개 미만입니다"
 
 #: core/imgread/chd.cpp:106
 #, c-format
 msgid "chd: track type %s is not supported"
-msgstr ""
+msgstr "chd: 지원하지 않는 트랙 형식입니다: %s"
 
 #: core/imgread/chd.cpp:115
 #, c-format
 msgid "Cannot open CHD file %s"
-msgstr ""
+msgstr "CHD 파일을 열 수 없습니다: %s"
 
 #: core/imgread/chd.cpp:122
 #, c-format
 msgid "Invalid CHD file %s"
-msgstr ""
+msgstr "잘못된 CHD 파일입니다: %s"
 
 #: core/imgread/chd.cpp:135
 #, c-format
 msgid "Invalid hunkbytes for CHD file %s"
-msgstr ""
+msgstr "CHD 파일의 hunkbytes 값이 잘못되었습니다: %s"
 
 #: core/imgread/chd.cpp:181
 msgid "Unexpected track number"
-msgstr ""
+msgstr "예상치 못한 트랙 번호입니다"
 
 #: core/imgread/chd.cpp:184
 msgid "Unsupported subtype or pre/postgap"
-msgstr ""
+msgstr "지원하지 않는 하위 형식 또는 프리갭/포스트갭입니다"
 
 #: core/imgread/chd.cpp:210
 msgid "Invalid CHD: less than 3 tracks"
-msgstr ""
+msgstr "잘못된 CHD: 트랙이 3개 미만입니다"
 
 #: core/imgread/chd.cpp:216
 msgid "Invalid CHD: no track found"
-msgstr ""
+msgstr "잘못된 CHD: 트랙을 찾을 수 없습니다"
 
 #: core/imgread/gdi.cpp:13
 #, c-format
 msgid "Cannot open GDI file %s"
-msgstr ""
+msgstr "GDI 파일을 열 수 없습니다: %s"
 
 #: core/imgread/gdi.cpp:24
 msgid "GDI file too big"
-msgstr ""
+msgstr "GDI 파일이 너무 큽니다"
 
 #: core/imgread/gdi.cpp:38 core/imgread/gdi.cpp:85 core/imgread/gdi.cpp:89
 #: core/imgread/gdi.cpp:96 core/imgread/gdi.cpp:102 core/imgread/gdi.cpp:108
 #: core/imgread/gdi.cpp:112 core/imgread/gdi.cpp:120 core/imgread/gdi.cpp:145
 msgid "Invalid GDI file"
-msgstr ""
+msgstr "잘못된 GDI 파일입니다"
 
 #: core/imgread/gdi.cpp:132
 #, c-format
 msgid "GDI file: Cannot open track %s"
-msgstr ""
+msgstr "GDI 파일: 트랙을 열 수 없습니다: %s"
 
 #: core/imgread/cdi.cpp:17
 #, c-format
 msgid "Cannot open CDI file %s"
-msgstr ""
+msgstr "CDI 파일을 열 수 없습니다: %s"
 
 #: core/imgread/cdi.cpp:23
 #, c-format
 msgid "Invalid CDI file %s"
-msgstr ""
+msgstr "잘못된 CDI 파일입니다: %s"
 
 #: core/imgread/cdi.cpp:27 core/imgread/cdi.cpp:31 core/imgread/cdi.cpp:49
 #: core/imgread/cdi.cpp:60 core/imgread/cdi.cpp:73
 msgid "Invalid CDI image"
-msgstr ""
+msgstr "잘못된 CDI 이미지입니다"
 
 #: core/imgread/cdi.cpp:78
 msgid "Invalid CDI sector size"
-msgstr ""
+msgstr "잘못된 CDI 섹터 크기입니다"
 
 #: core/imgread/cdi.cpp:126
 msgid "Cannot re-open CDI file"
-msgstr ""
+msgstr "CDI 파일을 다시 열 수 없습니다"
 
 #: core/hw/naomi/card_reader.cpp:291 core/hw/naomi/card_reader.cpp:585
 #: core/hw/maple/maple_jvs.cpp:2661
 msgid "Card ejected"
-msgstr ""
+msgstr "카드가 배출되었습니다"
 
 #: core/hw/naomi/naomi.cpp:359
 #, c-format
 msgid "Speed: %3d"
-msgstr ""
+msgstr "속도: %3d"
 
 #: core/hw/naomi/printer.cpp:857
 msgid "Print out saved"
-msgstr ""
+msgstr "인쇄물을 저장했습니다"
 
 #: core/hw/naomi/systemsp.cpp:2187
 #, c-format
 msgid "SystemSP: Cannot open CompactFlash file %s"
-msgstr ""
+msgstr "SystemSP: CompactFlash 파일을 열 수 없습니다: %s"
 
 #: core/hw/naomi/naomi_m3comm.cpp:86
 msgid "Network started"
-msgstr ""
+msgstr "네트워크가 시작되었습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:131 core/hw/naomi/naomi_cart.cpp:367
 #: core/hw/naomi/naomi_cart.cpp:387 core/hw/naomi/naomi_cart.cpp:413
 #: core/hw/naomi/naomi_cart.cpp:837 core/hw/naomi/gdcartridge.cpp:599
 msgid "Memory allocation failed"
-msgstr ""
+msgstr "메모리 할당에 실패했습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:175 core/hw/naomi/naomi_cart.cpp:205
 #, c-format
 msgid "Error: cannot load BIOS %s"
-msgstr ""
+msgstr "오류: BIOS를 불러올 수 없습니다: %s"
 
 #: core/hw/naomi/naomi_cart.cpp:217
 msgid "Unknown game"
-msgstr ""
+msgstr "알 수 없는 게임입니다"
 
 #: core/hw/naomi/naomi_cart.cpp:243
 #, c-format
 msgid "Cannot open %s or %s"
-msgstr ""
+msgstr "%s 또는 %s 파일을 열 수 없습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:245
 #, c-format
 msgid "Cannot open %s"
-msgstr ""
+msgstr "%s 파일을 열 수 없습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:324
 msgid "Invalid ROM"
-msgstr ""
+msgstr "잘못된 ROM입니다"
 
 #: core/hw/naomi/naomi_cart.cpp:345
 #, c-format
 msgid "Cannot find %s"
-msgstr ""
+msgstr "%s 파일을 찾을 수 없습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:355 core/hw/naomi/naomi_cart.cpp:372
 #, c-format
 msgid "Invalid ROM: truncated %s"
-msgstr ""
+msgstr "잘못된 ROM: %s 파일이 잘려 있습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:465
 msgid "Error: cannot load BIOS from naomi.zip"
-msgstr ""
+msgstr "오류: naomi.zip에서 BIOS를 불러올 수 없습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:481 core/hw/naomi/naomi_cart.cpp:531
 #, c-format
 msgid "Error: can't open %s"
-msgstr ""
+msgstr "오류: %s 파일을 열 수 없습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:489 core/hw/naomi/naomi_cart.cpp:505
 msgid "Error: Invalid LST file"
-msgstr ""
+msgstr "오류: 잘못된 LST 파일입니다"
 
 #: core/hw/naomi/naomi_cart.cpp:544
 msgid "Invalid empty ROM"
-msgstr ""
+msgstr "잘못된 빈 ROM입니다"
 
 #: core/hw/naomi/naomi_cart.cpp:551
 msgid "Out of memory"
-msgstr ""
+msgstr "메모리가 부족합니다"
 
 #: core/hw/naomi/naomi_cart.cpp:602
 msgid "Error: Failed to load BIN/DAT file"
-msgstr ""
+msgstr "오류: BIN/DAT 파일을 불러오지 못했습니다"
 
 #: core/hw/naomi/naomi_cart.cpp:743 core/hw/naomi/multiboard.cpp:462
 #: core/hw/naomi/multiboard.cpp:479 core/ui/settings_controls.cpp:179
 #: core/ui/settings_controls.cpp:243
 msgid "Left"
-msgstr ""
+msgstr "왼쪽"
 
 #: core/hw/naomi/naomi_cart.cpp:743 core/hw/naomi/multiboard.cpp:456
 #: core/hw/naomi/multiboard.cpp:466 core/hw/naomi/multiboard.cpp:483
 #: core/ui/settings_controls.cpp:180 core/ui/settings_controls.cpp:244
 msgid "Right"
-msgstr ""
+msgstr "오른쪽"
 
 #: core/hw/naomi/midiffb.cpp:76
 msgid "Calibration done"
-msgstr ""
+msgstr "보정 완료"
 
 #: core/hw/naomi/midiffb.cpp:201
 msgid "Calibrating the wheel. Keep it centered."
-msgstr ""
+msgstr "핸들을 보정하는 중입니다. 가운데에 둔 채로 기다려 주세요."
 
 #: core/hw/naomi/gdcartridge.cpp:526
 #, c-format
 msgid "Naomi GDROM: Cannot open %s.chd"
-msgstr ""
+msgstr "Naomi GDROM: %s.chd 파일을 열 수 없습니다"
 
 #: core/hw/naomi/gdcartridge.cpp:611
 msgid "Naomi GDROM: Could not find the file to decrypt."
-msgstr ""
+msgstr "Naomi GDROM: 복호화할 파일을 찾을 수 없습니다."
 
 #: core/hw/naomi/multiboard.cpp:475
 msgid "Center"
-msgstr ""
+msgstr "가운데"
 
 #: core/reios/reios.cpp:366 core/reios/reios.cpp:369
 msgid "Reboot to BIOS"
-msgstr ""
+msgstr "BIOS로 재부팅"
 
 #: core/reios/reios.cpp:662
 #, c-format
 msgid "Failed to open ELF %s"
-msgstr ""
+msgstr "ELF 파일을 열 수 없습니다: %s"
 
 #: core/reios/reios.cpp:671
 #, c-format
 msgid "Failed to locate bootfile %s"
-msgstr ""
+msgstr "부트 파일을 찾을 수 없습니다: %s"
 
 #: core/reios/reios.cpp:684
 msgid "Naomi boot failure"
-msgstr ""
+msgstr "Naomi 부팅 실패"
 
 #: core/reios/reios.cpp:690
 msgid "Invalid cart size"
-msgstr ""
+msgstr "잘못된 카트리지 크기입니다"
 
 #: core/cheats.cpp:776 core/cheats.cpp:781
 msgid "Invalid cheat code"
-msgstr ""
+msgstr "잘못된 치트 코드입니다"
 
 #: core/cheats.cpp:863 core/cheats.cpp:902 core/cheats.cpp:915
 msgid "Missing value"
-msgstr ""
+msgstr "값이 누락되었습니다"
 
 #: core/cheats.cpp:881
 msgid "Missing values"
-msgstr ""
+msgstr "여러 값이 누락되었습니다"
 
 #: core/cheats.cpp:928
 msgid "Missing address or value"
-msgstr ""
+msgstr "주소 또는 값이 누락되었습니다"
 
 #: core/cheats.cpp:937 core/cheats.cpp:1041
 msgid "Unsupported cheat type"
-msgstr ""
+msgstr "지원하지 않는 치트 유형입니다"
 
 #: core/cheats.cpp:945
 msgid "Missing count or value"
-msgstr ""
+msgstr "개수 또는 값이 누락되었습니다"
 
 #: core/cheats.cpp:959 core/cheats.cpp:983
 msgid "Missing count or destination address"
-msgstr ""
+msgstr "개수 또는 대상 주소가 누락되었습니다"
 
 #: core/cheats.cpp:971
 msgid "Master codes aren't supported"
-msgstr ""
+msgstr "마스터 코드는 지원하지 않습니다"
 
 #: core/cheats.cpp:1001 core/cheats.cpp:1030
 msgid "Unsupported conditional code"
-msgstr ""
+msgstr "지원하지 않는 조건부 코드입니다"
 
 #: core/cheats.cpp:1011
 msgid "Missing test address"
-msgstr ""
+msgstr "비교 대상 주소가 누락되었습니다"
 
 #: core/cheats.cpp:1112
 msgid "Can't save cheat file"
-msgstr ""
+msgstr "치트 파일을 저장할 수 없습니다"
 
 #: core/ui/settings_video.cpp:85
 msgid "Graphics API"
-msgstr ""
+msgstr "그래픽 API"
 
 #: core/ui/settings_video.cpp:96
 msgid "MoltenVK: An implementation of Vulkan that runs on Apple's Metal graphics framework"
-msgstr ""
+msgstr "MoltenVK: Apple의 Metal 그래픽 프레임워크에서 동작하는 Vulkan 구현체"
 
 #: core/ui/settings_video.cpp:116
 msgid "Transparent Sorting"
-msgstr ""
+msgstr "투명 폴리곤 정렬"
 
 #: core/ui/settings_video.cpp:121
 msgid "Per Triangle"
-msgstr ""
+msgstr "삼각형 단위"
 
 #: core/ui/settings_video.cpp:123
 msgid "Sort transparent polygons per triangle. Fast but may produce graphical glitches"
-msgstr ""
+msgstr "투명 폴리곤을 삼각형 단위로 정렬합니다. 빠르지만 그래픽 오류가 생길 수 있습니다"
 
 #: core/ui/settings_video.cpp:125
 msgid "Per Strip"
-msgstr ""
+msgstr "스트립 단위"
 
 #: core/ui/settings_video.cpp:127
 msgid "Sort transparent polygons per strip. Faster but may produce graphical glitches"
-msgstr ""
+msgstr "투명 폴리곤을 스트립 단위로 정렬합니다. 더 빠르지만 그래픽 오류가 생길 수 있습니다"
 
 #: core/ui/settings_video.cpp:131
 msgid "Per Pixel"
-msgstr ""
+msgstr "픽셀 단위"
 
 #: core/ui/settings_video.cpp:133
 msgid "Sort transparent polygons per pixel. Slower but accurate"
-msgstr ""
+msgstr "투명 폴리곤을 픽셀 단위로 정렬합니다. 느리지만 정확합니다"
 
 #: core/ui/settings_video.cpp:153
 msgid "Rendering Options"
-msgstr ""
+msgstr "렌더링 옵션"
 
 #: core/ui/settings_video.cpp:156
 msgid "Half"
-msgstr ""
+msgstr "절반"
 
 #: core/ui/settings_video.cpp:156 core/ui/settings_network.cpp:40
 msgid "Native"
-msgstr ""
+msgstr "네이티브"
 
 #: core/ui/settings_video.cpp:201
 msgid "Internal Resolution"
-msgstr ""
+msgstr "내부 해상도"
 
 #: core/ui/settings_video.cpp:203
 msgid "Internal render resolution. Higher is better, but more demanding on the GPU. Values higher than your display resolution (but no more than double your display resolution) can be used for supersampling, which provides high-quality antialiasing without reducing sharpness."
-msgstr ""
+msgstr "내부 렌더링 해상도입니다. 높을수록 좋지만 GPU 부담이 커집니다. 디스플레이 해상도보다 높은 값(단, 디스플레이 해상도의 2배 이하)을 쓰면 슈퍼샘플링이 적용되어, 선명도를 유지하면서 고품질 안티에일리어싱 효과를 얻을 수 있습니다."
 
 #: core/ui/settings_video.cpp:204
 msgid "Integer Scaling"
-msgstr ""
+msgstr "정수배 스케일링"
 
 #: core/ui/settings_video.cpp:204
 msgid "Scales the output by the maximum integer multiple allowed by the display resolution."
-msgstr ""
+msgstr "디스플레이 해상도가 허용하는 최대 정수배로 출력 화면을 확대합니다."
 
 #: core/ui/settings_video.cpp:205
 msgid "Linear Interpolation"
-msgstr ""
+msgstr "선형 보간"
 
 #: core/ui/settings_video.cpp:205
 msgid "Scales the output with linear interpolation. Will use nearest neighbor interpolation otherwise. Disable with integer scaling."
-msgstr ""
+msgstr "출력 화면을 선형 보간으로 확대합니다. 끄면 최근접 이웃 보간을 사용합니다. 정수배 스케일링을 쓸 때는 꺼 주세요."
 
 #: core/ui/settings_video.cpp:207
 msgid "VSync"
-msgstr ""
+msgstr "수직 동기화"
 
 #: core/ui/settings_video.cpp:207
 msgid "Synchronizes the frame rate with the screen refresh rate. Recommended"
-msgstr ""
+msgstr "프레임 속도를 화면 주사율에 맞춥니다. 권장"
 
 #: core/ui/settings_video.cpp:212
 msgid "Frame Pacing (Experimental)"
-msgstr ""
+msgstr "프레임 페이싱 (실험적)"
 
 #: core/ui/settings_video.cpp:213
 msgid "Provide the GPU with presentation timing for each frame to replicate original frame pacing."
-msgstr ""
+msgstr "원본의 프레임 간격을 재현하기 위해 각 프레임의 표시 타이밍을 GPU에 전달합니다."
 
 #: core/ui/settings_video.cpp:216
 msgid "Duplicate frames"
-msgstr ""
+msgstr "프레임 복제"
 
 #: core/ui/settings_video.cpp:216
 msgid "Duplicate frames on high refresh rate monitors (120 Hz and higher)"
-msgstr ""
+msgstr "고주사율 모니터(120Hz 이상)에서 프레임을 복제합니다"
 
 #: core/ui/settings_video.cpp:221
 msgid "Show VMU In-game"
-msgstr ""
+msgstr "게임 중 VMU 표시"
 
 #: core/ui/settings_video.cpp:221
 msgid "Show the VMU LCD screens while in-game"
-msgstr ""
+msgstr "게임 중에 VMU LCD 화면을 표시합니다"
 
 #: core/ui/settings_video.cpp:222
 msgid "Full Framebuffer Emulation"
-msgstr ""
+msgstr "전체 프레임버퍼 에뮬레이션"
 
 #: core/ui/settings_video.cpp:223
 msgid "Fully accurate VRAM framebuffer emulation. Helps games that directly access the framebuffer for special effects. Very slow and incompatible with upscaling and wide screen."
-msgstr ""
+msgstr "VRAM 프레임버퍼를 완전히 정확하게 에뮬레이션합니다. 특수 효과를 위해 프레임버퍼에 직접 접근하는 게임에 도움이 됩니다. 매우 느리며 업스케일링 및 와이드스크린과 호환되지 않습니다."
 
 #: core/ui/settings_video.cpp:227
 msgid "Load Custom Textures"
-msgstr ""
+msgstr "커스텀 텍스처 불러오기"
 
 #: core/ui/settings_video.cpp:228
 msgid "Load custom/high-res textures from data/textures/<game id>"
-msgstr ""
+msgstr "data/textures/<game id>에서 커스텀/고해상도 텍스처를 불러옵니다"
 
 #: core/ui/settings_video.cpp:232
 msgid "Preload Custom Textures"
-msgstr ""
+msgstr "커스텀 텍스처 미리 불러오기"
 
 #: core/ui/settings_video.cpp:233
 msgid "Preload custom textures at game start. May improve performance but increases memory usage"
-msgstr ""
+msgstr "게임 시작 시 커스텀 텍스처를 미리 불러옵니다. 성능이 좋아질 수 있지만 메모리 사용량이 늘어납니다"
 
 #: core/ui/settings_video.cpp:239
 msgid "Aspect Ratio"
-msgstr ""
+msgstr "화면 비율"
 
 #: core/ui/settings_video.cpp:241
 msgid "Widescreen"
-msgstr ""
+msgstr "와이드스크린"
 
 #: core/ui/settings_video.cpp:242
 msgid "Draw geometry outside of the normal 4:3 aspect ratio. May produce graphical glitches in the revealed areas.\n"
 "Aspect Fit and shows the full 16:9 content."
-msgstr ""
+msgstr "일반 4:3 화면 비율 바깥의 지오메트리도 그립니다. 새로 드러나는 영역에 그래픽 오류가 생길 수 있습니다.\n비율에 맞춰 16:9 영역 전체를 표시합니다."
 
 #: core/ui/settings_video.cpp:247
 msgid "Super Widescreen"
-msgstr ""
+msgstr "슈퍼 와이드스크린"
 
 #: core/ui/settings_video.cpp:248
 msgid "Use the full width of the screen or window when its aspect ratio is greater than 16:9.\n"
 "Aspect Fill and remove black bars. Not compatible with integer scaling."
-msgstr ""
+msgstr "화면이나 창의 비율이 16:9보다 넓을 때 전체 너비를 사용합니다.\n화면을 꽉 채워 검은 여백을 없앱니다. 정수배 스케일링과 호환되지 않습니다."
 
 #: core/ui/settings_video.cpp:251
 msgid "Widescreen Game Cheats"
-msgstr ""
+msgstr "와이드스크린 게임 치트"
 
 #: core/ui/settings_video.cpp:252
 msgid "Modify the game so that it displays in 16:9 anamorphic format and use horizontal screen stretching. Only some games are supported."
-msgstr ""
+msgstr "게임을 16:9 아나모픽 형식으로 표시하도록 수정하고 화면을 가로로 늘립니다. 일부 게임만 지원합니다."
 
 #: core/ui/settings_video.cpp:253
 msgid "Horizontal Stretching"
-msgstr ""
+msgstr "가로 늘이기"
 
 #: core/ui/settings_video.cpp:254
 msgid "Stretch the screen horizontally"
-msgstr ""
+msgstr "화면을 가로로 늘립니다"
 
 #: core/ui/settings_video.cpp:255
 msgid "Rotate Screen 90°"
-msgstr ""
+msgstr "화면 90° 회전"
 
 #: core/ui/settings_video.cpp:255
 msgid "Rotate the screen 90° counterclockwise"
-msgstr ""
+msgstr "화면을 시계 반대 방향으로 90° 회전합니다"
 
 #: core/ui/settings_video.cpp:260
 msgid "Per Pixel Settings"
-msgstr ""
+msgstr "픽셀 단위 설정"
 
 #: core/ui/settings_video.cpp:263
 msgid "512 MB"
-msgstr ""
+msgstr "512 MB"
 
 #: core/ui/settings_video.cpp:263
 msgid "1 GB"
-msgstr ""
+msgstr "1 GB"
 
 #: core/ui/settings_video.cpp:263
 msgid "2 GB"
-msgstr ""
+msgstr "2 GB"
 
 #: core/ui/settings_video.cpp:263
 msgid "4 GB"
-msgstr ""
+msgstr "4 GB"
 
 #: core/ui/settings_video.cpp:301
 msgid "Pixel Buffer Size"
-msgstr ""
+msgstr "픽셀 버퍼 크기"
 
 #: core/ui/settings_video.cpp:303
 msgid "The size of the pixel buffer. May need to be increased when upscaling by a large factor."
-msgstr ""
+msgstr "픽셀 버퍼의 크기입니다. 높은 배율로 업스케일링할 때는 늘려야 할 수 있습니다."
 
 #: core/ui/settings_video.cpp:305
 msgid "Maximum Layers"
-msgstr ""
+msgstr "최대 레이어 수"
 
 #: core/ui/settings_video.cpp:306
 msgid "Maximum number of transparent layers. May need to be increased for some complex scenes. Decreasing it may improve performance."
-msgstr ""
+msgstr "투명 레이어의 최대 개수입니다. 일부 복잡한 장면에서는 늘려야 할 수 있습니다. 줄이면 성능이 좋아질 수 있습니다."
 
 #: core/ui/settings_video.cpp:309
 msgid "Performance"
-msgstr ""
+msgstr "성능"
 
 #: core/ui/settings_video.cpp:311
 msgid "Automatic Frame Skipping:"
-msgstr ""
+msgstr "자동 프레임 스킵:"
 
 #: core/ui/settings_video.cpp:313 core/ui/settings_video.cpp:338
 #: core/ui/settings_network.cpp:89
 msgid "Disabled"
-msgstr ""
+msgstr "사용 안 함"
 
 #: core/ui/settings_video.cpp:313
 msgid "No frame skipping"
-msgstr ""
+msgstr "프레임을 건너뛰지 않습니다"
 
 #: core/ui/settings_video.cpp:315
 msgid "Normal"
-msgstr ""
+msgstr "보통"
 
 #: core/ui/settings_video.cpp:315
 msgid "Skip a frame when the GPU and CPU are both running slow"
-msgstr ""
+msgstr "GPU와 CPU가 모두 느릴 때 프레임을 건너뜁니다"
 
 #: core/ui/settings_video.cpp:317
 msgid "Maximum"
-msgstr ""
+msgstr "최대"
 
 #: core/ui/settings_video.cpp:317
 msgid "Skip a frame when the GPU is running slow"
-msgstr ""
+msgstr "GPU가 느릴 때 프레임을 건너뜁니다"
 
 #: core/ui/settings_video.cpp:320
 msgid "Frame Skipping"
-msgstr ""
+msgstr "프레임 스킵"
 
 #: core/ui/settings_video.cpp:321
 msgid "Number of frames to skip between two actually rendered frames"
-msgstr ""
+msgstr "실제로 렌더링되는 두 프레임 사이에 건너뛸 프레임 수"
 
 #: core/ui/settings_video.cpp:322
 msgid "Shadows"
-msgstr ""
+msgstr "그림자"
 
 #: core/ui/settings_video.cpp:323
 msgid "Enable modifier volumes, usually used for shadows"
-msgstr ""
+msgstr "주로 그림자에 쓰이는 모디파이어 볼륨을 활성화합니다"
 
 #: core/ui/settings_video.cpp:324
 msgid "Fog"
-msgstr ""
+msgstr "안개"
 
 #: core/ui/settings_video.cpp:324
 msgid "Enable fog effects"
-msgstr ""
+msgstr "안개 효과를 활성화합니다"
 
 #: core/ui/settings_video.cpp:327 core/ui/settings.cpp:311
 msgid "Advanced"
-msgstr ""
+msgstr "고급"
 
 #: core/ui/settings_video.cpp:329
 msgid "Delay Frame Swapping"
-msgstr ""
+msgstr "프레임 교체 지연"
 
 #: core/ui/settings_video.cpp:330
 msgid "Useful to avoid flashing screen or glitchy videos. Not recommended on slow platforms"
-msgstr ""
+msgstr "화면 깜빡임이나 영상 오류를 막는 데 유용합니다. 느린 기기에서는 권장하지 않습니다"
 
 #: core/ui/settings_video.cpp:331
 msgid "Fix Upscale Bleeding Edge"
-msgstr ""
+msgstr "업스케일 가장자리 번짐 보정"
 
 #: core/ui/settings_video.cpp:332
 msgid "Helps with texture bleeding case when upscaling. Disabling it can help if pixels are warping when upscaling in 2D games (MVC2, CVS, KOF, etc.)"
-msgstr ""
+msgstr "업스케일링 시 텍스처 번짐 현상을 줄여 줍니다. 2D 게임(MVC2, CVS, KOF 등)에서 업스케일링 시 픽셀이 뒤틀리면 끄는 것이 도움이 될 수 있습니다"
 
 #: core/ui/settings_video.cpp:333
 msgid "Native Depth Interpolation"
-msgstr ""
+msgstr "네이티브 깊이 보간"
 
 #: core/ui/settings_video.cpp:334
 msgid "Helps with texture corruption and depth issues on AMD GPUs. Can also help Intel GPUs in some cases."
-msgstr ""
+msgstr "AMD GPU에서 텍스처 깨짐과 깊이 문제를 줄여 줍니다. 경우에 따라 Intel GPU에도 도움이 됩니다."
 
 #: core/ui/settings_video.cpp:335
 msgid "Copy Rendered Textures to VRAM"
-msgstr ""
+msgstr "렌더링된 텍스처를 VRAM에 복사"
 
 #: core/ui/settings_video.cpp:336
 msgid "Copy rendered-to textures back to VRAM. Slower but accurate"
-msgstr ""
+msgstr "렌더 타깃 텍스처를 VRAM에 다시 복사합니다. 느리지만 정확합니다"
 
 #: core/ui/settings_video.cpp:375
 msgid "Anisotropic Filtering"
-msgstr ""
+msgstr "비등방성 필터링"
 
 #: core/ui/settings_video.cpp:377
 msgid "Higher values make textures viewed at oblique angles look sharper, but are more demanding on the GPU. This option only has a visible impact on mipmapped textures."
-msgstr ""
+msgstr "값이 높을수록 비스듬한 각도에서 보이는 텍스처가 선명해지지만 GPU 부담이 커집니다. 이 옵션은 밉맵이 적용된 텍스처에만 눈에 띄는 효과가 있습니다."
 
 #: core/ui/settings_video.cpp:379
 msgid "Texture Filtering:"
-msgstr ""
+msgstr "텍스처 필터링:"
 
 #: core/ui/settings_video.cpp:381 core/ui/settings_general.cpp:231
 #: core/ui/settings_general.cpp:235 core/ui/settings_general.cpp:240
 msgid "Default"
-msgstr ""
+msgstr "기본값"
 
 #: core/ui/settings_video.cpp:381
 msgid "Use the game's default texture filtering"
-msgstr ""
+msgstr "게임의 기본 텍스처 필터링을 사용합니다"
 
 #: core/ui/settings_video.cpp:383
 msgid "Force Nearest-Neighbor"
-msgstr ""
+msgstr "최근접 이웃 강제"
 
 #: core/ui/settings_video.cpp:383
 msgid "Force nearest-neighbor filtering for all textures. Crisper appearance, but may cause various rendering issues. This option usually does not affect performance."
-msgstr ""
+msgstr "모든 텍스처에 최근접 이웃 필터링을 강제합니다. 더 선명해 보이지만 여러 렌더링 문제가 생길 수 있습니다. 보통 성능에는 영향이 없습니다."
 
 #: core/ui/settings_video.cpp:385
 msgid "Force Linear"
-msgstr ""
+msgstr "선형 강제"
 
 #: core/ui/settings_video.cpp:385
 msgid "Force linear filtering for all textures. Smoother appearance, but may cause various rendering issues. This option usually does not affect performance."
-msgstr ""
+msgstr "모든 텍스처에 선형 필터링을 강제합니다. 더 부드러워 보이지만 여러 렌더링 문제가 생길 수 있습니다. 보통 성능에는 영향이 없습니다."
 
 #: core/ui/settings_video.cpp:388
 msgid "Show FPS Counter"
-msgstr ""
+msgstr "FPS 표시"
 
 #: core/ui/settings_video.cpp:388
 msgid "Show on-screen frame/sec counter"
-msgstr ""
+msgstr "화면에 초당 프레임 수를 표시합니다"
 
 #: core/ui/settings_video.cpp:393
 msgid "Video Routing (Syphon)"
-msgstr ""
+msgstr "비디오 라우팅 (Syphon)"
 
 #: core/ui/settings_video.cpp:396
 msgid "Video Routing (Spout)"
-msgstr ""
+msgstr "비디오 라우팅 (Spout)"
 
 #: core/ui/settings_video.cpp:398
 msgid "Video Routing (Only available with OpenGL or DirectX 11)"
-msgstr ""
+msgstr "비디오 라우팅 (OpenGL 또는 DirectX 11에서만 사용 가능)"
 
 #: core/ui/settings_video.cpp:404
 msgid "Send video content to another program"
-msgstr ""
+msgstr "영상을 다른 프로그램으로 보냅니다"
 
 #: core/ui/settings_video.cpp:405
 msgid "e.g. Route GPU texture to OBS Studio directly instead of using CPU intensive Display/Window Capture"
-msgstr ""
+msgstr "예: CPU 부담이 큰 디스플레이/창 캡처 대신 GPU 텍스처를 OBS Studio로 직접 전달"
 
 #: core/ui/settings_video.cpp:409
 msgid "Scale down before sending"
-msgstr ""
+msgstr "보내기 전에 축소"
 
 #: core/ui/settings_video.cpp:409
 msgid "Could increase performance when sharing a smaller texture, YMMV"
-msgstr ""
+msgstr "더 작은 텍스처를 공유하면 성능이 좋아질 수 있습니다 (환경에 따라 다름)"
 
 #: core/ui/settings_video.cpp:413
 msgid "Output vertical resolution"
-msgstr ""
+msgstr "출력 세로 해상도"
 
 #: core/ui/settings_video.cpp:418
 #, c-format
 msgid "Output texture size: %d x %d"
-msgstr ""
+msgstr "출력 텍스처 크기: %d x %d"
 
 #: core/ui/settings_general.cpp:51
 msgid "Set"
-msgstr ""
+msgstr "지정"
 
 #: core/ui/settings_general.cpp:108 core/ui/settings_general.cpp:293
 #: core/ui/gui_cheats.cpp:102
 msgid "Add"
-msgstr ""
+msgstr "추가"
 
 #: core/ui/settings_general.cpp:161 core/ui/gui.cpp:745
 msgid "Select a Content Folder"
-msgstr ""
+msgstr "콘텐츠 폴더 선택"
 
 #: core/ui/settings_general.cpp:191
 msgid "System Default"
-msgstr ""
+msgstr "시스템 기본값"
 
 #: core/ui/settings_general.cpp:211
 msgid "UI Language"
-msgstr ""
+msgstr "UI 언어"
 
 #: core/ui/settings_general.cpp:231
 msgid "Japanese"
-msgstr ""
+msgstr "일본어"
 
 #: core/ui/settings_general.cpp:231
 msgid "English"
-msgstr ""
+msgstr "영어"
 
 #: core/ui/settings_general.cpp:231
 msgid "German"
-msgstr ""
+msgstr "독일어"
 
 #: core/ui/settings_general.cpp:231
 msgid "French"
-msgstr ""
+msgstr "프랑스어"
 
 #: core/ui/settings_general.cpp:231
 msgid "Spanish"
-msgstr ""
+msgstr "스페인어"
 
 #: core/ui/settings_general.cpp:231
 msgid "Italian"
-msgstr ""
+msgstr "이탈리아어"
 
 #: core/ui/settings_general.cpp:232
 msgid "Dreamcast Language"
-msgstr ""
+msgstr "드림캐스트 언어"
 
 #: core/ui/settings_general.cpp:233
 msgid "The language as configured in the Dreamcast BIOS"
-msgstr ""
+msgstr "드림캐스트 BIOS에 설정된 언어"
 
 #: core/ui/settings_general.cpp:236
 msgid "Broadcast"
-msgstr ""
+msgstr "방송 방식"
 
 #: core/ui/settings_general.cpp:237
 msgid "TV broadcasting standard for non-VGA modes"
-msgstr ""
+msgstr "VGA 이외의 모드에서 사용할 TV 방송 규격"
 
 #: core/ui/settings_general.cpp:240 core/ui/settings_general.cpp:241
 msgid "Japan"
-msgstr ""
+msgstr "일본"
 
 #: core/ui/settings_general.cpp:240 core/ui/settings_general.cpp:241
 msgid "USA"
-msgstr ""
+msgstr "미국"
 
 #: core/ui/settings_general.cpp:240
 msgid "Europe"
-msgstr ""
+msgstr "유럽"
 
 #: core/ui/settings_general.cpp:241
 msgctxt "region"
 msgid "Export"
-msgstr ""
+msgstr "수출용"
 
 #: core/ui/settings_general.cpp:241
 msgid "Korea"
-msgstr ""
+msgstr "한국"
 
 #: core/ui/settings_general.cpp:243
 msgid "Region"
-msgstr ""
+msgstr "지역"
 
 #: core/ui/settings_general.cpp:244
 msgid "BIOS region"
-msgstr ""
+msgstr "BIOS 지역"
 
 #: core/ui/settings_general.cpp:246
 msgid "VGA"
-msgstr ""
+msgstr "VGA"
 
 #: core/ui/settings_general.cpp:246
 msgid "RGB Component"
-msgstr ""
+msgstr "RGB 컴포넌트"
 
 #: core/ui/settings_general.cpp:246
 msgid "TV Composite"
-msgstr ""
+msgstr "TV 컴포지트"
 
 #: core/ui/settings_general.cpp:253
 msgid "Cable"
-msgstr ""
+msgstr "케이블"
 
 #: core/ui/settings_general.cpp:266
 msgid "Video connection type"
-msgstr ""
+msgstr "영상 연결 방식"
 
 #: core/ui/settings_general.cpp:276
 msgid "Content Location"
-msgstr ""
+msgstr "콘텐츠 위치"
 
 #: core/ui/settings_general.cpp:297 core/ui/settings_general.cpp:361
 msgid "Rescan Content"
-msgstr ""
+msgstr "콘텐츠 다시 검색"
 
 #: core/ui/settings_general.cpp:309
 msgid "The folders where your games are stored"
-msgstr ""
+msgstr "게임이 저장된 폴더"
 
 #: core/ui/settings_general.cpp:315
 msgid "Data Folder"
-msgstr ""
+msgstr "데이터 폴더"
 
 #: core/ui/settings_general.cpp:323
 msgid "The folder containing BIOS files, as well as saved VMUs and states"
-msgstr ""
+msgstr "BIOS 파일과 저장된 VMU, 상태 저장 파일이 들어 있는 폴더"
 
 #: core/ui/settings_general.cpp:328
 msgid "Home Folder"
-msgstr ""
+msgstr "홈 폴더"
 
 #: core/ui/settings_general.cpp:337
 msgctxt "action"
 msgid "Import"
-msgstr ""
+msgstr "가져오기"
 
 #: core/ui/settings_general.cpp:340
 msgctxt "action"
 msgid "Export"
-msgstr ""
+msgstr "내보내기"
 
 #: core/ui/settings_general.cpp:345
 msgid "Reveal in Finder"
-msgstr ""
+msgstr "Finder에서 보기"
 
 #: core/ui/settings_general.cpp:355
 msgid "The folder where Flycast saves configuration files and VMUs. BIOS files should be in a subfolder named \"data\""
-msgstr ""
+msgstr "Flycast가 설정 파일과 VMU를 저장하는 폴더입니다. BIOS 파일은 \"data\"라는 하위 폴더에 넣어야 합니다"
 
 #: core/ui/settings_general.cpp:366
 msgid "Box Art Game List"
-msgstr ""
+msgstr "박스 아트 게임 목록"
 
 #: core/ui/settings_general.cpp:367
 msgid "Display game cover art in the game list."
-msgstr ""
+msgstr "게임 목록에 게임 표지를 표시합니다."
 
 #: core/ui/settings_general.cpp:368
 msgid "Fetch Box Art"
-msgstr ""
+msgstr "박스 아트 받기"
 
 #: core/ui/settings_general.cpp:369
 msgid "Fetch cover images from TheGamesDB.net."
-msgstr ""
+msgstr "TheGamesDB.net에서 표지 이미지를 받아옵니다."
 
 #: core/ui/settings_general.cpp:370
 msgid "UI Scaling"
-msgstr ""
+msgstr "UI 배율"
 
 #: core/ui/settings_general.cpp:370
 msgid "Adjust the size of UI elements and fonts."
-msgstr ""
+msgstr "UI 요소와 글꼴의 크기를 조절합니다."
 
 #: core/ui/settings_general.cpp:375
 msgid "Apply"
-msgstr ""
+msgstr "적용"
 
 #: core/ui/settings_general.cpp:381
 msgid "Dark"
-msgstr ""
+msgstr "다크"
 
 #: core/ui/settings_general.cpp:381
 msgid "Light"
-msgstr ""
+msgstr "라이트"
 
 #: core/ui/settings_general.cpp:381
 msgid "Dreamcast"
-msgstr ""
+msgstr "드림캐스트"
 
 #: core/ui/settings_general.cpp:381
 msgid "High Contrast"
-msgstr ""
+msgstr "고대비"
 
 #: core/ui/settings_general.cpp:381
 msgid "Nintendo"
-msgstr ""
+msgstr "닌텐도"
 
 #: core/ui/settings_general.cpp:381
 msgid "Aqua Chill"
-msgstr ""
+msgstr "아쿠아 칠"
 
 #: core/ui/settings_general.cpp:383
 msgid "UI Theme"
-msgstr ""
+msgstr "UI 테마"
 
 #: core/ui/settings_general.cpp:384
 msgid "Select the UI color theme."
-msgstr ""
+msgstr "UI 색상 테마를 선택합니다."
 
 #: core/ui/settings_general.cpp:390
 msgid "Hide Legacy Naomi Roms"
-msgstr ""
+msgstr "구형 Naomi 롬 숨기기"
 
 #: core/ui/settings_general.cpp:391
 msgid "Hide .bin, .dat and .lst files from the content browser"
-msgstr ""
+msgstr "콘텐츠 목록에서 .bin, .dat, .lst 파일을 숨깁니다"
 
 #: core/ui/settings_general.cpp:394
 msgid "Use SAF File Picker"
-msgstr ""
+msgstr "SAF 파일 선택기 사용"
 
 #: core/ui/settings_general.cpp:395
 msgid "Use Android Storage Access Framework file picker to select folders and files. Ignored on Android 10 and later."
-msgstr ""
+msgstr "폴더와 파일을 선택할 때 Android 저장소 액세스 프레임워크(SAF) 파일 선택기를 사용합니다. Android 10 이상에서는 무시됩니다."
 
 #: core/ui/settings_general.cpp:398
 msgid "Automatic State:"
-msgstr ""
+msgstr "자동 상태:"
 
 #: core/ui/settings_general.cpp:399 core/ui/gui_cheats.cpp:104
 msgid "Load"
-msgstr ""
+msgstr "불러오기"
 
 #: core/ui/settings_general.cpp:400
 msgid "Load the last saved state of the game when starting"
-msgstr ""
+msgstr "게임을 시작할 때 마지막으로 저장한 상태를 불러옵니다"
 
 #: core/ui/settings_general.cpp:402 core/ui/vgamepad.cpp:73
 msgid "Save"
-msgstr ""
+msgstr "저장"
 
 #: core/ui/settings_general.cpp:403
 msgid "Save the state of the game when stopping"
-msgstr ""
+msgstr "게임을 종료할 때 상태를 저장합니다"
 
 #: core/ui/settings_general.cpp:404
 msgid "Naomi Free Play"
-msgstr ""
+msgstr "Naomi 프리 플레이"
 
 #: core/ui/settings_general.cpp:404
 msgid "Configure Naomi games in Free Play mode."
-msgstr ""
+msgstr "Naomi 게임을 프리 플레이(무료 플레이) 모드로 설정합니다."
 
 #: core/ui/settings_general.cpp:406
 msgid "Discord Presence"
-msgstr ""
+msgstr "Discord 활동 상태"
 
 #: core/ui/settings_general.cpp:406
 msgid "Show which game you are playing on Discord"
-msgstr ""
+msgstr "Discord에 플레이 중인 게임을 표시합니다"
 
 #: core/ui/settings_general.cpp:409
 msgid "Enable RetroAchievements"
-msgstr ""
+msgstr "RetroAchievements 사용"
 
 #: core/ui/settings_general.cpp:409
 msgid "Track your game achievements using RetroAchievements.org"
-msgstr ""
+msgstr "RetroAchievements.org로 게임 업적을 기록합니다"
 
 #: core/ui/settings_general.cpp:414
 msgid "Enable RetroAchievements hardcore mode. Using cheats and loading a state are not allowed in this mode."
-msgstr ""
+msgstr "RetroAchievements 하드코어 모드를 사용합니다. 이 모드에서는 치트 사용과 상태 불러오기를 할 수 없습니다."
 
 #: core/ui/settings_general.cpp:415
 msgid "Username"
-msgstr ""
+msgstr "사용자 이름"
 
 #: core/ui/settings_general.cpp:423
 msgid "Authentication successful"
-msgstr ""
+msgstr "인증에 성공했습니다"
 
 #: core/ui/settings_general.cpp:426
 msgid "Logout"
-msgstr ""
+msgstr "로그아웃"
 
 #: core/ui/settings_general.cpp:432
 msgid "Password"
-msgstr ""
+msgstr "비밀번호"
 
 #: core/ui/settings_general.cpp:436
 msgid "Authenticating..."
-msgstr ""
+msgstr "인증 중..."
 
 #: core/ui/settings_general.cpp:449
 msgid "Login"
-msgstr ""
+msgstr "로그인"
 
 #: core/ui/settings_general.cpp:464
 msgid "Custom Paths"
-msgstr ""
+msgstr "사용자 지정 경로"
 
 #: core/ui/settings_general.cpp:466
 msgid "BIOS Folders"
-msgstr ""
+msgstr "BIOS 폴더"
 
 #: core/ui/settings_general.cpp:466
 msgid "Select a BIOS folder"
-msgstr ""
+msgstr "BIOS 폴더 선택"
 
 #: core/ui/settings_general.cpp:467
 msgid "Folders containing BIOS files (e.g. dc_boot.bin or dc_bios.bin) and arcade BIOS"
-msgstr ""
+msgstr "BIOS 파일(예: dc_boot.bin 또는 dc_bios.bin)과 아케이드 BIOS가 들어 있는 폴더"
 
 #: core/ui/settings_general.cpp:471
 msgid "VMU Folder"
-msgstr ""
+msgstr "VMU 폴더"
 
 #: core/ui/settings_general.cpp:471
 msgid "Select the VMU folder"
-msgstr ""
+msgstr "VMU 폴더 선택"
 
 #: core/ui/settings_general.cpp:472
 msgid "Folder where VMU (.bin) saves are stored"
-msgstr ""
+msgstr "VMU(.bin) 세이브가 저장되는 폴더"
 
 #: core/ui/settings_general.cpp:475
 msgid "Savestate Folders"
-msgstr ""
+msgstr "상태 저장 폴더"
 
 #: core/ui/settings_general.cpp:475
 msgid "Select a savestate folder"
-msgstr ""
+msgstr "상태 저장 폴더 선택"
 
 #: core/ui/settings_general.cpp:476
 msgid "Folders for save states. First path is used for new states; all are searched when loading"
-msgstr ""
+msgstr "상태 저장 파일용 폴더입니다. 새 상태는 첫 번째 경로에 저장되며, 불러올 때는 모든 경로를 검색합니다"
 
 #: core/ui/settings_general.cpp:479
 msgid "Game Save Folder"
-msgstr ""
+msgstr "게임 세이브 폴더"
 
 #: core/ui/settings_general.cpp:479
 msgid "Select the game save folder"
-msgstr ""
+msgstr "게임 세이브 폴더 선택"
 
 #: core/ui/settings_general.cpp:480
 msgid "Folder for game save data (e.g. arcade NVRAM)"
-msgstr ""
+msgstr "게임 세이브 데이터용 폴더 (예: 아케이드 NVRAM)"
 
 #: core/ui/settings_general.cpp:484
 msgid "Texture Pack Folders"
-msgstr ""
+msgstr "텍스처 팩 폴더"
 
 #: core/ui/settings_general.cpp:484
 msgid "Select a texture pack folder"
-msgstr ""
+msgstr "텍스처 팩 폴더 선택"
 
 #: core/ui/settings_general.cpp:485
 msgid "Folders containing textures/<gameId> or <gameId> under a textures subfolder"
-msgstr ""
+msgstr "<gameId> 폴더 또는 textures/<gameId> 폴더가 들어 있는 폴더"
 
 #: core/ui/settings_general.cpp:489
 msgid "Texture Dump Folder"
-msgstr ""
+msgstr "텍스처 덤프 폴더"
 
 #: core/ui/settings_general.cpp:489
 msgid "Select the texture dump folder"
-msgstr ""
+msgstr "텍스처 덤프 폴더 선택"
 
 #: core/ui/settings_general.cpp:490
 msgid "Folder where texture dumps are saved. Game-specific subfolders will be created automatically"
-msgstr ""
+msgstr "덤프한 텍스처가 저장되는 폴더입니다. 게임별 하위 폴더는 자동으로 만들어집니다"
 
 #: core/ui/settings_general.cpp:493
 msgid "Box Art Folder"
-msgstr ""
+msgstr "박스 아트 폴더"
 
 #: core/ui/settings_general.cpp:493
 msgid "Select the box art folder"
-msgstr ""
+msgstr "박스 아트 폴더 선택"
 
 #: core/ui/settings_general.cpp:494
 msgid "Folder containing box art images (png/jpg). If empty, Flycast will use the default Home Folder/boxart for downloads and generated art"
-msgstr ""
+msgstr "박스 아트 이미지(png/jpg)가 들어 있는 폴더입니다. 비워 두면 Flycast는 다운로드하거나 생성한 이미지에 기본 경로인 홈 폴더/boxart를 사용합니다"
 
 #: core/ui/settings_general.cpp:497
 msgid "Controller Mapping Folders"
-msgstr ""
+msgstr "컨트롤러 매핑 폴더"
 
 #: core/ui/settings_general.cpp:497
 msgid "Select a controller mapping folder"
-msgstr ""
+msgstr "컨트롤러 매핑 폴더 선택"
 
 #: core/ui/settings_general.cpp:498
 msgid "Folders containing controller mapping files (.cfg). The emulator also looks in Home Folder/mappings. Per-game mappings are suffixed with _<gameId>.cfg"
-msgstr ""
+msgstr "컨트롤러 매핑 파일(.cfg)이 들어 있는 폴더입니다. 홈 폴더/mappings도 함께 검색합니다. 게임별 매핑 파일은 이름 끝에 _<gameId>.cfg가 붙습니다"
 
 #: core/ui/settings_general.cpp:501
 msgid "Cheat Folders"
-msgstr ""
+msgstr "치트 폴더"
 
 #: core/ui/settings_general.cpp:501
 msgid "Select a cheat folder"
-msgstr ""
+msgstr "치트 폴더 선택"
 
 #: core/ui/settings_general.cpp:502
 msgid "Folders containing cheat files (.cht/.txt) named with the game ID. Flycast will auto-load matching files if present"
-msgstr ""
+msgstr "게임 ID로 이름 지은 치트 파일(.cht/.txt)이 들어 있는 폴더입니다. 일치하는 파일이 있으면 Flycast가 자동으로 불러옵니다"
 
 #: core/ui/gui_chat.h:46 core/ui/gui_chat.h:48
 msgid "P2"
-msgstr ""
+msgstr "P2"
 
 #: core/ui/gui_chat.h:46 core/ui/gui_chat.h:48
 msgid "P1"
-msgstr ""
+msgstr "P1"
 
 #: core/ui/game_scanner.cpp:167
 msgid "Dreamcast BIOS"
-msgstr ""
+msgstr "드림캐스트 BIOS"
 
 #: core/ui/settings_controls.cpp:43 core/ui/settings_controls.cpp:65
 #: core/ui/settings_controls.cpp:167
 msgid "None"
-msgstr ""
+msgstr "없음"
 
 #: core/ui/settings_controls.cpp:44
 msgid "Sega Controller"
-msgstr ""
+msgstr "세가 컨트롤러"
 
 #: core/ui/settings_controls.cpp:45
 msgid "Light Gun"
-msgstr ""
+msgstr "라이트건"
 
 #: core/ui/settings_controls.cpp:46 core/input/keyboard_device.h:82
 msgid "Keyboard"
-msgstr ""
+msgstr "키보드"
 
 #: core/ui/settings_controls.cpp:47 core/input/mouse.h:62
 msgid "Mouse"
-msgstr ""
+msgstr "마우스"
 
 #: core/ui/settings_controls.cpp:48
 msgid "Twin Stick"
-msgstr ""
+msgstr "트윈 스틱"
 
 #: core/ui/settings_controls.cpp:49
 msgid "Arcade/Ascii Stick"
-msgstr ""
+msgstr "아케이드/아스키 스틱"
 
 #: core/ui/settings_controls.cpp:50
 msgid "Maracas Controller"
-msgstr ""
+msgstr "마라카스 컨트롤러"
 
 #: core/ui/settings_controls.cpp:51
 msgid "Fishing Controller"
-msgstr ""
+msgstr "낚시 컨트롤러"
 
 #: core/ui/settings_controls.cpp:52
 msgid "Pop'n Music controller"
-msgstr ""
+msgstr "팝픈뮤직 컨트롤러"
 
 #: core/ui/settings_controls.cpp:53
 msgid "Racing Controller"
-msgstr ""
+msgstr "레이싱 컨트롤러"
 
 #: core/ui/settings_controls.cpp:54
 msgid "Densha de Go! Controller"
-msgstr ""
+msgstr "전차로 GO! 컨트롤러"
 
 #: core/ui/settings_controls.cpp:55
 msgid "Panther DC/Full Controller"
-msgstr ""
+msgstr "Panther DC/Full 컨트롤러"
 
 #: core/ui/settings_controls.cpp:56
 msgid "DreamParaPara Controller"
-msgstr ""
+msgstr "DreamParaPara 컨트롤러"
 
 #: core/ui/settings_controls.cpp:66
 msgid "Sega VMU"
-msgstr ""
+msgstr "세가 VMU"
 
 #: core/ui/settings_controls.cpp:67
 msgid "Vibration Pack"
-msgstr ""
+msgstr "진동팩"
 
 #: core/ui/settings_controls.cpp:68
 msgid "Microphone"
-msgstr ""
+msgstr "마이크"
 
 #: core/ui/settings_controls.cpp:69
 msgid "DreamPotato"
-msgstr ""
+msgstr "DreamPotato"
 
 #: core/ui/settings_controls.cpp:167
 msgid "All"
-msgstr ""
+msgstr "모두"
 
 #: core/ui/settings_controls.cpp:176 core/ui/settings_controls.cpp:240
 msgid "Directions"
-msgstr ""
+msgstr "방향"
 
 #: core/ui/settings_controls.cpp:177 core/ui/settings_controls.cpp:241
 msgid "Up"
-msgstr ""
+msgstr "위"
 
 #: core/ui/settings_controls.cpp:178 core/ui/settings_controls.cpp:242
 msgid "Down"
-msgstr ""
+msgstr "아래"
 
 #: core/ui/settings_controls.cpp:182 core/ui/settings_controls.cpp:246
 msgid "Thumbstick Up"
-msgstr ""
+msgstr "스틱 위"
 
 #: core/ui/settings_controls.cpp:183 core/ui/settings_controls.cpp:247
 msgid "Thumbstick Down"
-msgstr ""
+msgstr "스틱 아래"
 
 #: core/ui/settings_controls.cpp:184 core/ui/settings_controls.cpp:248
 msgid "Thumbstick Left"
-msgstr ""
+msgstr "스틱 왼쪽"
 
 #: core/ui/settings_controls.cpp:185 core/ui/settings_controls.cpp:249
 msgid "Thumbstick Right"
-msgstr ""
+msgstr "스틱 오른쪽"
 
 #: core/ui/settings_controls.cpp:187 core/ui/settings_controls.cpp:251
 msgid "R.Thumbstick Up"
-msgstr ""
+msgstr "R 스틱 위"
 
 #: core/ui/settings_controls.cpp:188 core/ui/settings_controls.cpp:252
 msgid "R.Thumbstick Down"
-msgstr ""
+msgstr "R 스틱 아래"
 
 #: core/ui/settings_controls.cpp:189 core/ui/settings_controls.cpp:253
 msgid "R.Thumbstick Left"
-msgstr ""
+msgstr "R 스틱 왼쪽"
 
 #: core/ui/settings_controls.cpp:190 core/ui/settings_controls.cpp:254
 msgid "R.Thumbstick Right"
-msgstr ""
+msgstr "R 스틱 오른쪽"
 
 #: core/ui/settings_controls.cpp:192
 msgid "Axis 3 Up"
-msgstr ""
+msgstr "3번 축 위"
 
 #: core/ui/settings_controls.cpp:193
 msgid "Axis 3 Down"
-msgstr ""
+msgstr "3번 축 아래"
 
 #: core/ui/settings_controls.cpp:194
 msgid "Axis 3 Left"
-msgstr ""
+msgstr "3번 축 왼쪽"
 
 #: core/ui/settings_controls.cpp:195
 msgid "Axis 3 Right"
-msgstr ""
+msgstr "3번 축 오른쪽"
 
 #: core/ui/settings_controls.cpp:202 core/ui/settings_controls.cpp:256
 msgid "Buttons"
-msgstr ""
+msgstr "버튼"
 
 #: core/ui/settings_controls.cpp:211 core/ui/settings_controls.cpp:267
 msgid "Triggers"
-msgstr ""
+msgstr "트리거"
 
 #: core/ui/settings_controls.cpp:212 core/ui/settings_controls.cpp:268
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:159
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:369
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:401
 msgid "Left Trigger"
-msgstr ""
+msgstr "왼쪽 트리거"
 
 #: core/ui/settings_controls.cpp:213 core/ui/settings_controls.cpp:269
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:161
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:371
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:403
 msgid "Right Trigger"
-msgstr ""
+msgstr "오른쪽 트리거"
 
 #: core/ui/settings_controls.cpp:214 core/ui/settings_controls.cpp:270
 msgid "Left Trigger 2"
-msgstr ""
+msgstr "왼쪽 트리거 2"
 
 #: core/ui/settings_controls.cpp:215 core/ui/settings_controls.cpp:271
 msgid "Right Trigger 2"
-msgstr ""
+msgstr "오른쪽 트리거 2"
 
 #: core/ui/settings_controls.cpp:217 core/ui/settings_controls.cpp:273
 msgid "System Buttons"
-msgstr ""
+msgstr "시스템 버튼"
 
 #: core/ui/settings_controls.cpp:219 core/ui/settings_controls.cpp:275
 msgid "Reload"
-msgstr ""
+msgstr "재장전"
 
 #: core/ui/settings_controls.cpp:221 core/ui/settings_controls.cpp:281
 msgid "Emulator"
-msgstr ""
+msgstr "에뮬레이터"
 
 #: core/ui/settings_controls.cpp:222 core/ui/settings_controls.cpp:282
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:359
 msgid "Menu"
-msgstr ""
+msgstr "메뉴"
 
 #: core/ui/settings_controls.cpp:223 core/ui/settings_controls.cpp:283
 #: core/ui/gui.cpp:625 core/ui/gui.cpp:894
 msgid "Exit"
-msgstr ""
+msgstr "종료"
 
 #: core/ui/settings_controls.cpp:224 core/ui/settings_controls.cpp:284
 msgid "Pause"
-msgstr ""
+msgstr "일시정지"
 
 #: core/ui/settings_controls.cpp:225 core/ui/settings_controls.cpp:285
 msgid "Fast-forward"
-msgstr ""
+msgstr "빨리 감기"
 
 #: core/ui/settings_controls.cpp:226 core/ui/settings_controls.cpp:286
 #: core/ui/gui.cpp:637
 msgid "Load State"
-msgstr ""
+msgstr "상태 불러오기"
 
 #: core/ui/settings_controls.cpp:227 core/ui/settings_controls.cpp:287
 #: core/ui/gui.cpp:645
 msgid "Save State"
-msgstr ""
+msgstr "상태 저장"
 
 #: core/ui/settings_controls.cpp:228 core/ui/settings_controls.cpp:288
 msgid "Load State in RAM"
-msgstr ""
+msgstr "RAM에서 상태 불러오기"
 
 #: core/ui/settings_controls.cpp:229 core/ui/settings_controls.cpp:289
 msgid "Save State in RAM"
-msgstr ""
+msgstr "RAM에 상태 저장"
 
 #: core/ui/settings_controls.cpp:230 core/ui/settings_controls.cpp:290
 msgid "Next Save State Slot"
-msgstr ""
+msgstr "다음 상태 저장 슬롯"
 
 #: core/ui/settings_controls.cpp:231 core/ui/settings_controls.cpp:291
 msgid "Previous Save State Slot"
-msgstr ""
+msgstr "이전 상태 저장 슬롯"
 
 #: core/ui/settings_controls.cpp:232 core/ui/settings_controls.cpp:292
 msgid "Bypass Emulated Keyboard"
-msgstr ""
+msgstr "에뮬레이트 키보드 우회"
 
 #: core/ui/settings_controls.cpp:233 core/ui/settings_controls.cpp:293
 msgid "Save Screenshot"
-msgstr ""
+msgstr "스크린샷 저장"
 
 #: core/ui/settings_controls.cpp:257
 msgid "Button 1"
-msgstr ""
+msgstr "버튼 1"
 
 #: core/ui/settings_controls.cpp:258
 msgid "Button 2"
-msgstr ""
+msgstr "버튼 2"
 
 #: core/ui/settings_controls.cpp:259
 msgid "Button 3"
-msgstr ""
+msgstr "버튼 3"
 
 #: core/ui/settings_controls.cpp:260 core/input/mouse.h:89
 msgid "Button 4"
-msgstr ""
+msgstr "버튼 4"
 
 #: core/ui/settings_controls.cpp:261 core/input/mouse.h:91
 msgid "Button 5"
-msgstr ""
+msgstr "버튼 5"
 
 #: core/ui/settings_controls.cpp:262
 msgid "Button 6"
-msgstr ""
+msgstr "버튼 6"
 
 #: core/ui/settings_controls.cpp:263
 msgid "Button 7"
-msgstr ""
+msgstr "버튼 7"
 
 #: core/ui/settings_controls.cpp:264
 msgid "Button 8"
-msgstr ""
+msgstr "버튼 8"
 
 #: core/ui/settings_controls.cpp:276
 msgid "Coin"
-msgstr ""
+msgstr "코인"
 
 #: core/ui/settings_controls.cpp:277
 msgid "Service"
-msgstr ""
+msgstr "서비스"
 
 #: core/ui/settings_controls.cpp:278
 msgid "Test"
-msgstr ""
+msgstr "테스트"
 
 #: core/ui/settings_controls.cpp:279
 msgid "Insert Card"
-msgstr ""
+msgstr "카드 넣기"
 
 #: core/ui/settings_controls.cpp:442 core/ui/settings_controls.cpp:847
 msgid "Map Control"
-msgstr ""
+msgstr "컨트롤 매핑"
 
 #: core/ui/settings_controls.cpp:444
 #, c-format
 msgid "Waiting for control '%s'..."
-msgstr ""
+msgstr "'%s' 입력을 기다리는 중..."
 
 #: core/ui/settings_controls.cpp:460
 #, c-format
 msgid "Time out in %d s"
-msgstr ""
+msgstr "%d초 후 시간 초과"
 
 #: core/ui/settings_controls.cpp:465
 msgid "Current inputs:"
-msgstr ""
+msgstr "현재 입력:"
 
 #: core/ui/settings_controls.cpp:489
 msgid "Confirm"
-msgstr ""
+msgstr "확인"
 
 #: core/ui/settings_controls.cpp:571
 msgid "Sequential"
-msgstr ""
+msgstr "순서대로 입력"
 
 #: core/ui/settings_controls.cpp:576
 msgid "When checked, this combo will only activate when all keys are pressed in the given sequence.\n"
 "When not checked, the combo will activate when all keys are pressed in any order."
-msgstr ""
+msgstr "체크하면 모든 키를 지정된 순서대로 눌렀을 때만 이 조합이 작동합니다.\n체크하지 않으면 순서와 관계없이 모든 키를 누르면 작동합니다."
 
 #: core/ui/settings_controls.cpp:633 core/ui/settings_controls.cpp:1073
 msgid "Controller Mapping"
-msgstr ""
+msgstr "컨트롤러 매핑"
 
 #: core/ui/settings_controls.cpp:635 core/ui/settings_controls.cpp:1070
 msgid "Map"
-msgstr ""
+msgstr "매핑"
 
 #: core/ui/settings_controls.cpp:636
 msgid "Unmap"
-msgstr ""
+msgstr "매핑 해제"
 
 #: core/ui/settings_controls.cpp:652 core/ui/settings_controls.cpp:895
 #: core/ui/settings.cpp:217
 msgid "Done"
-msgstr ""
+msgstr "완료"
 
 #: core/ui/settings_controls.cpp:672 core/ui/settings_controls.cpp:684
 #: core/ui/settings_controls.cpp:1013 core/ui/settings_controls.cpp:1027
 msgid "Port"
-msgstr ""
+msgstr "포트"
 
 #: core/ui/settings_controls.cpp:686 core/ui/settings_controls.cpp:750
 msgid "Dreamcast Controls"
-msgstr ""
+msgstr "드림캐스트 컨트롤"
 
 #: core/ui/settings_controls.cpp:689 core/ui/settings_controls.cpp:698
 #: core/ui/settings.cpp:259
 msgid "Delete Game Config"
-msgstr ""
+msgstr "게임별 설정 삭제"
 
 #: core/ui/settings_controls.cpp:689 core/ui/settings_controls.cpp:707
 #: core/ui/settings.cpp:268
 msgid "Make Game Config"
-msgstr ""
+msgstr "게임별 설정 만들기"
 
 #: core/ui/settings_controls.cpp:712
 msgid "Reset..."
-msgstr ""
+msgstr "초기화..."
 
 #: core/ui/settings_controls.cpp:713 core/ui/settings_controls.cpp:717
 msgid "Confirm Reset"
-msgstr ""
+msgstr "초기화 확인"
 
 #: core/ui/settings_controls.cpp:719
 msgid "Are you sure you want to reset the mappings to default?"
-msgstr ""
+msgstr "매핑을 기본값으로 초기화하시겠습니까?"
 
 #: core/ui/settings_controls.cpp:723
 msgid "Controller Type:"
-msgstr ""
+msgstr "컨트롤러 종류:"
 
 #: core/ui/settings_controls.cpp:724
 msgid "Gamepad"
-msgstr ""
+msgstr "게임패드"
 
 #: core/ui/settings_controls.cpp:727
 msgid "Arcade / Hit Box"
-msgstr ""
+msgstr "아케이드 / 히트박스"
 
 #: core/ui/settings_controls.cpp:734 core/ui/settings_about.cpp:149
 msgid "Yes"
-msgstr ""
+msgstr "예"
 
 #: core/ui/settings_controls.cpp:741 core/ui/settings_about.cpp:155
 msgid "No"
-msgstr ""
+msgstr "아니요"
 
 #: core/ui/settings_controls.cpp:750
 msgid "Arcade Controls"
-msgstr ""
+msgstr "아케이드 컨트롤"
 
 #: core/ui/settings_controls.cpp:893 core/ui/settings_controls.cpp:1093
 msgid "Gamepad Settings"
-msgstr ""
+msgstr "게임패드 설정"
 
 #: core/ui/settings_controls.cpp:937
 msgid "Haptic"
-msgstr ""
+msgstr "햅틱"
 
 #: core/ui/settings_controls.cpp:938 core/ui/settings_controls.cpp:974
 msgid "Power"
-msgstr ""
+msgstr "강도"
 
 #: core/ui/settings_controls.cpp:938
 msgid "Haptic feedback power"
-msgstr ""
+msgstr "햅틱 피드백 강도"
 
 #: core/ui/settings_controls.cpp:940
 msgid "View"
-msgstr ""
+msgstr "표시"
 
 #: core/ui/settings_controls.cpp:941
 msgid "Transparency"
-msgstr ""
+msgstr "투명도"
 
 #: core/ui/settings_controls.cpp:941
 msgid "Virtual gamepad buttons transparency"
-msgstr ""
+msgstr "가상 게임패드 버튼 투명도"
 
 #: core/ui/settings_controls.cpp:947
 msgid "Select a PNG file"
-msgstr ""
+msgstr "PNG 파일 선택"
 
 #: core/ui/settings_controls.cpp:948
 msgid "Choose Image..."
-msgstr ""
+msgstr "이미지 선택..."
 
 #: core/ui/settings_controls.cpp:960
 msgid "Use Default"
-msgstr ""
+msgstr "기본값 사용"
 
 #: core/ui/settings_controls.cpp:971
 msgid "Rumble"
-msgstr ""
+msgstr "진동"
 
 #: core/ui/settings_controls.cpp:977
 msgid "Rumble power"
-msgstr ""
+msgstr "진동 강도"
 
 #: core/ui/settings_controls.cpp:981
 msgid "Thumbsticks"
-msgstr ""
+msgstr "아날로그 스틱"
 
 #: core/ui/settings_controls.cpp:984
 msgid "Dead zone"
-msgstr ""
+msgstr "데드존"
 
 #: core/ui/settings_controls.cpp:987
 msgid "Minimum deflection to register as input"
-msgstr ""
+msgstr "입력으로 인식할 최소 기울기"
 
 #: core/ui/settings_controls.cpp:990
 msgid "Saturation"
-msgstr ""
+msgstr "포화도"
 
 #: core/ui/settings_controls.cpp:993
 msgid "Value sent to the game at 100% thumbstick deflection. Values greater than 100% will saturate before full deflection of the thumbstick."
-msgstr ""
+msgstr "스틱을 100% 기울였을 때 게임에 전달되는 값입니다. 100%보다 크면 스틱을 끝까지 기울이기 전에 최댓값에 도달합니다."
 
 #: core/ui/settings_controls.cpp:1006
 msgid "Physical Devices"
-msgstr ""
+msgstr "물리 장치"
 
 #: core/ui/settings_controls.cpp:1010 core/ui/settings_controls.cpp:1021
 msgid "System"
-msgstr ""
+msgstr "시스템"
 
 #: core/ui/settings_controls.cpp:1011 core/ui/settings_controls.cpp:1024
 #: core/ui/gui_cheats.cpp:71
 msgid "Name"
-msgstr ""
+msgstr "이름"
 
 #: core/ui/settings_controls.cpp:1045
 #, c-format
 msgid "DreamLink: %s"
-msgstr ""
+msgstr "DreamLink: %s"
 
 #: core/ui/settings_controls.cpp:1081
 msgid "Edit Layout"
-msgstr ""
+msgstr "레이아웃 편집"
 
 #: core/ui/settings_controls.cpp:1092 core/ui/gui.cpp:621 core/ui/gui.cpp:879
 #: core/ui/settings.cpp:213
 msgid "Settings"
-msgstr ""
+msgstr "설정"
 
 #: core/ui/settings_controls.cpp:1102
 msgid "Mouse sensitivity"
-msgstr ""
+msgstr "마우스 감도"
 
 #: core/ui/settings_controls.cpp:1104
 msgid "Use Raw Input"
-msgstr ""
+msgstr "Raw Input 사용"
 
 #: core/ui/settings_controls.cpp:1104
 msgid "Supports multiple pointing devices (mice, light guns) and keyboards"
-msgstr ""
+msgstr "여러 포인팅 장치(마우스, 라이트건)와 키보드를 지원합니다"
 
 #: core/ui/settings_controls.cpp:1108
 msgid "Dreamcast Devices"
-msgstr ""
+msgstr "드림캐스트 장치"
 
 #: core/ui/settings_controls.cpp:1121
 #, c-format
 msgid "Port %c"
-msgstr ""
+msgstr "포트 %c"
 
 #: core/ui/settings_controls.cpp:1190
 msgid "Crosshair color"
-msgstr ""
+msgstr "조준점 색상"
 
 #: core/ui/settings_controls.cpp:1194
 msgid "Crosshair"
-msgstr ""
+msgstr "조준점"
 
 #: core/ui/settings_controls.cpp:1217
 msgid "Per Game VMU A1"
-msgstr ""
+msgstr "게임별 VMU A1"
 
 #: core/ui/settings_controls.cpp:1217
 msgid "When enabled, each game has its own VMU on port 1 of controller A."
-msgstr ""
+msgstr "켜면 게임마다 컨트롤러 A의 1번 포트에 별도의 VMU를 사용합니다."
 
 #: core/ui/settings_controls.cpp:1220
 msgid "Use Physical VMU Storage"
-msgstr ""
+msgstr "실물 VMU 저장소 사용"
 
 #: core/ui/settings_controls.cpp:1221
 msgid "Enables read and write access to physical VMU storage via DreamPicoPort or DreamPotato. This is not compatible with load state events."
-msgstr ""
+msgstr "DreamPicoPort 또는 DreamPotato를 통해 실물 VMU 저장소를 읽고 쓸 수 있게 합니다. 상태 불러오기와는 호환되지 않습니다."
 
 #: core/ui/settings_controls.cpp:1226
 msgid "Crosshair Size"
-msgstr ""
+msgstr "조준점 크기"
 
 #: core/ui/gui_achievements.cpp:286 core/ui/gui_cheats.cpp:103
 msgid "Close"
-msgstr ""
+msgstr "닫기"
 
 #: core/ui/gui_achievements.cpp:297
 #, c-format
 msgid "You have unlocked %d of %d achievements and %d of %d points."
-msgstr ""
+msgstr "업적 %d개(전체 %d개)와 %d포인트(전체 %d포인트)를 달성했습니다."
 
 #: core/ui/gui_achievements.cpp:325
 msgid "Locked"
-msgstr ""
+msgstr "미달성"
 
 #: core/ui/gui_achievements.cpp:325
 msgid "Active Challenges"
-msgstr ""
+msgstr "진행 중인 도전"
 
 #: core/ui/gui_achievements.cpp:325
 msgid "Almost There"
-msgstr ""
+msgstr "달성 임박"
 
 #: core/ui/gui_achievements.cpp:327
 msgid "Unlocked"
-msgstr ""
+msgstr "달성"
 
 #: core/ui/gui_achievements.cpp:327
 msgid "Recently Unlocked"
-msgstr ""
+msgstr "최근 달성"
 
 #: core/ui/mainui.cpp:66
 msgid "Renderer error:"
-msgstr ""
+msgstr "렌더러 오류:"
 
 #: core/ui/mainui.cpp:67
 msgid "The game has been paused but it is recommended to restart Flycast"
-msgstr ""
+msgstr "게임이 일시정지되었습니다. Flycast를 다시 시작하는 것을 권장합니다"
 
 #: core/ui/mainui.cpp:87
 msgid "Renderer initialization failed.\n"
 "Please select a different graphics API"
-msgstr ""
+msgstr "렌더러 초기화에 실패했습니다.\n다른 그래픽 API를 선택해 주세요"
 
 #: core/ui/gui.cpp:469
 msgid "Flycast has stopped."
-msgstr ""
+msgstr "Flycast가 중지되었습니다."
 
 #: core/ui/gui.cpp:576
 msgid "Resume"
-msgstr ""
+msgstr "계속하기"
 
 #: core/ui/gui.cpp:585
 msgid "Cheats"
-msgstr ""
+msgstr "치트"
 
 #: core/ui/gui.cpp:592
 msgid "Achievements"
-msgstr ""
+msgstr "업적"
 
 #: core/ui/gui.cpp:598
 msgid "Barcode Card"
-msgstr ""
+msgstr "바코드 카드"
 
 #: core/ui/gui.cpp:609
 msgid "Insert Disk"
-msgstr ""
+msgstr "디스크 넣기"
 
 #: core/ui/gui.cpp:609
 msgid "Eject Disk"
-msgstr ""
+msgstr "디스크 꺼내기"
 
 #: core/ui/gui.cpp:625
 msgid "Close Game"
-msgstr ""
+msgstr "게임 종료"
 
 #: core/ui/gui.cpp:654
 #, c-format
 msgid "Slot %d"
-msgstr ""
+msgstr "슬롯 %d"
 
 #: core/ui/gui.cpp:664
 msgid "Empty"
-msgstr ""
+msgstr "비어 있음"
 
 #: core/ui/gui.cpp:692 core/ui/gui_cheats.cpp:48
 msgid "OK"
-msgstr ""
+msgstr "확인"
 
 #: core/ui/gui.cpp:712 core/ui/gui.cpp:713
 msgid "Incorrect Content Location?"
-msgstr ""
+msgstr "콘텐츠 위치가 올바르지 않나요?"
 
 #: core/ui/gui.cpp:716
 #, c-format
 msgid "Scanned %d folders but no game can be found!"
-msgstr ""
+msgstr "폴더 %d개를 검색했지만 게임을 찾을 수 없습니다!"
 
 #: core/ui/gui.cpp:721
 msgid "Reselect"
-msgstr ""
+msgstr "다시 선택"
 
 #: core/ui/gui.cpp:730 core/ui/gui.cpp:908 core/ui/gui.cpp:1145
 #: core/ui/gui.cpp:1158 core/ui/gui.cpp:1301 core/ui/gui_cheats.cpp:47
 #: core/ui/gui_util.cpp:180 core/ui/vgamepad.cpp:87
 msgid "Cancel"
-msgstr ""
+msgstr "취소"
 
 #: core/ui/gui.cpp:875
 msgid "GAMES"
-msgstr ""
+msgstr "게임"
 
 #: core/ui/gui.cpp:882 core/ui/gui.cpp:883
 msgid "Filter"
-msgstr ""
+msgstr "필터"
 
 #: core/ui/gui.cpp:889 core/ui/gui.cpp:890
 msgid "Load..."
-msgstr ""
+msgstr "불러오기..."
 
 #: core/ui/gui.cpp:1011
 msgid "Your game list is empty"
-msgstr ""
+msgstr "게임 목록이 비어 있습니다"
 
 #: core/ui/gui.cpp:1021
 msgid "Add Game Folder"
-msgstr ""
+msgstr "게임 폴더 추가"
 
 #: core/ui/gui.cpp:1053 core/ui/gui.cpp:1064
 msgid "Invalid selection:"
-msgstr ""
+msgstr "잘못된 선택:"
 
 #: core/ui/gui.cpp:1053 core/ui/gui.cpp:1064
 msgid "Flycast cannot write to this folder."
-msgstr ""
+msgstr "Flycast가 이 폴더에 쓸 수 없습니다."
 
 #: core/ui/gui.cpp:1092
 msgid "Select Flycast Home Folder"
-msgstr ""
+msgstr "Flycast 홈 폴더 선택"
 
 #: core/ui/gui.cpp:1126 core/ui/gui.cpp:1247 core/emulator.cpp:690
 msgid "Starting..."
-msgstr ""
+msgstr "시작하는 중..."
 
 #: core/ui/gui.cpp:1138
 msgid "Starting Network..."
-msgstr ""
+msgstr "네트워크 시작 중..."
 
 #: core/ui/gui.cpp:1140
 msgid "Press Start to start the game now."
-msgstr ""
+msgstr "Start 버튼을 누르면 바로 게임을 시작합니다."
 
 #: core/ui/gui.cpp:1148 core/ui/gui.cpp:1151
 msgid "Start Now"
-msgstr ""
+msgstr "지금 시작"
 
 #: core/ui/gui.cpp:1249
 msgid "Loading..."
-msgstr ""
+msgstr "불러오는 중..."
 
 #: core/ui/gui.cpp:1285
 msgid "Preloading custom textures"
-msgstr ""
+msgstr "커스텀 텍스처를 미리 불러오는 중"
 
 #: core/ui/gui.cpp:1288
 msgid "Preparing..."
-msgstr ""
+msgstr "준비 중..."
 
 #: core/ui/gui.cpp:1610
 #, c-format
 msgid "Save state slot %d"
-msgstr ""
+msgstr "상태 저장 슬롯 %d"
 
 #: core/ui/gui.cpp:1678
 msgid "No screenshot available"
-msgstr ""
+msgstr "스크린샷이 없습니다"
 
 #: core/ui/gui.cpp:1684
 msgid "Screenshot saved"
-msgstr ""
+msgstr "스크린샷을 저장했습니다"
 
 #: core/ui/gui.cpp:1686
 msgid "Error saving screenshot"
-msgstr ""
+msgstr "스크린샷 저장 중 오류가 발생했습니다"
 
 #: core/ui/settings_audio.cpp:25
 msgid "Enable DSP"
-msgstr ""
+msgstr "DSP 사용"
 
 #: core/ui/settings_audio.cpp:26
 msgid "Enable the Dreamcast Digital Sound Processor. Only recommended on fast platforms"
-msgstr ""
+msgstr "드림캐스트 디지털 사운드 프로세서를 사용합니다. 고성능 기기에서만 권장합니다"
 
 #: core/ui/settings_audio.cpp:27
 msgid "Enable VMU Sounds"
-msgstr ""
+msgstr "VMU 소리 사용"
 
 #: core/ui/settings_audio.cpp:27
 msgid "Play VMU beeps when enabled."
-msgstr ""
+msgstr "켜면 VMU 비프음을 재생합니다."
 
 #: core/ui/settings_audio.cpp:29
 msgid "Volume Level"
-msgstr ""
+msgstr "음량"
 
 #: core/ui/settings_audio.cpp:29
 msgid "Adjust the emulator's audio level"
-msgstr ""
+msgstr "에뮬레이터의 음량을 조절합니다"
 
 #: core/ui/settings_audio.cpp:35
 msgid "Automatic Latency"
-msgstr ""
+msgstr "자동 지연 시간"
 
 #: core/ui/settings_audio.cpp:36
 msgid "Automatically set audio latency. Recommended"
-msgstr ""
+msgstr "오디오 지연 시간을 자동으로 설정합니다. 권장"
 
 #: core/ui/settings_audio.cpp:42
 msgid "Latency"
-msgstr ""
+msgstr "지연 시간"
 
 #: core/ui/settings_audio.cpp:45
 msgid "Sets the maximum audio latency. Not supported by all audio drivers."
-msgstr ""
+msgstr "최대 오디오 지연 시간을 설정합니다. 일부 오디오 드라이버에서는 지원되지 않습니다."
 
 #: core/ui/settings_audio.cpp:58
 msgid "Audio Driver"
-msgstr ""
+msgstr "오디오 드라이버"
 
 #: core/ui/settings_audio.cpp:61
 msgid "auto - Automatic driver selection"
-msgstr ""
+msgstr "auto - 드라이버 자동 선택"
 
 #: core/ui/settings_audio.cpp:80
 msgid "The audio driver to use"
-msgstr ""
+msgstr "사용할 오디오 드라이버"
 
 #: core/ui/gui_cheats.cpp:45
 msgid "ADD CHEAT"
-msgstr ""
+msgstr "치트 추가"
 
 #: core/ui/gui_cheats.cpp:72 core/ui/settings_network.cpp:171
 msgid "Code"
-msgstr ""
+msgstr "코드"
 
 #: core/ui/gui_cheats.cpp:95
 msgid "Select a cheat file"
-msgstr ""
+msgstr "치트 파일 선택"
 
 #: core/ui/gui_cheats.cpp:100
 msgid "CHEATS"
-msgstr ""
+msgstr "치트"
 
 #: core/ui/gui_cheats.cpp:137
 msgid "(No cheat loaded)"
-msgstr ""
+msgstr "(불러온 치트 없음)"
 
 #: core/ui/settings.cpp:35
 msgid "CPU Mode"
-msgstr ""
+msgstr "CPU 모드"
 
 #: core/ui/settings.cpp:38
 msgid "Dynarec"
-msgstr ""
+msgstr "Dynarec"
 
 #: core/ui/settings.cpp:39
 msgid "Use the dynamic recompiler. Recommended in most cases"
-msgstr ""
+msgstr "동적 리컴파일러를 사용합니다. 대부분의 경우 권장"
 
 #: core/ui/settings.cpp:41
 msgid "Interpreter"
-msgstr ""
+msgstr "인터프리터"
 
 #: core/ui/settings.cpp:42
 msgid "Use the interpreter. Very slow but may help in case of a dynarec problem"
-msgstr ""
+msgstr "인터프리터를 사용합니다. 매우 느리지만 Dynarec에 문제가 있을 때 도움이 될 수 있습니다"
 
 #: core/ui/settings.cpp:45
 msgid "SH4 Clock"
-msgstr ""
+msgstr "SH4 클럭"
 
 #: core/ui/settings.cpp:46
 msgid "Over/Underclock the main SH4 CPU. Default is 200 MHz. Other values may crash, freeze or trigger unexpected nuclear reactions."
-msgstr ""
+msgstr "메인 SH4 CPU를 오버클럭/언더클럭합니다. 기본값은 200MHz입니다. 다른 값은 충돌이나 멈춤, 또는 예상치 못한 핵반응을 일으킬 수 있습니다."
 
 #: core/ui/settings.cpp:94
 msgid "Other"
-msgstr ""
+msgstr "기타"
 
 #: core/ui/settings.cpp:96
 msgid "HLE BIOS"
-msgstr ""
+msgstr "HLE BIOS"
 
 #: core/ui/settings.cpp:96
 msgid "Force high-level BIOS emulation"
-msgstr ""
+msgstr "상위 수준 BIOS 에뮬레이션(HLE)을 강제합니다"
 
 #: core/ui/settings.cpp:97
 msgid "Multi-threaded emulation"
-msgstr ""
+msgstr "멀티스레드 에뮬레이션"
 
 #: core/ui/settings.cpp:98
 msgid "Run the emulated CPU and GPU on different threads"
-msgstr ""
+msgstr "에뮬레이트되는 CPU와 GPU를 별도의 스레드에서 실행합니다"
 
 #: core/ui/settings.cpp:100
 msgid "Serial Console"
-msgstr ""
+msgstr "시리얼 콘솔"
 
 #: core/ui/settings.cpp:101
 msgid "Dump the Dreamcast serial console to stdout"
-msgstr ""
+msgstr "드림캐스트 시리얼 콘솔 출력을 stdout으로 내보냅니다"
 
 #: core/ui/settings.cpp:105
 msgid "Dreamcast 32MB RAM Mod"
-msgstr ""
+msgstr "드림캐스트 32MB RAM 개조"
 
 #: core/ui/settings.cpp:106
 msgid "Enables 32MB RAM Mod for Dreamcast. May affect compatibility"
-msgstr ""
+msgstr "드림캐스트에 32MB RAM 개조를 적용합니다. 호환성에 영향을 줄 수 있습니다"
 
 #: core/ui/settings.cpp:108
 msgid "Dump Textures"
-msgstr ""
+msgstr "텍스처 덤프"
 
 #: core/ui/settings.cpp:109
 msgid "Dump all textures into data/texdump/<game id>"
-msgstr ""
+msgstr "모든 텍스처를 data/texdump/<game id>에 덤프합니다"
 
 #: core/ui/settings.cpp:113
 msgid "Dump Replaced Textures"
-msgstr ""
+msgstr "교체된 텍스처도 덤프"
 
 #: core/ui/settings.cpp:114
 msgid "Always dump textures that are already replaced by custom textures"
-msgstr ""
+msgstr "커스텀 텍스처로 이미 교체된 텍스처도 항상 덤프합니다"
 
 #: core/ui/settings.cpp:115
 msgid "Discard Video and Animated Textures"
-msgstr ""
+msgstr "영상 및 애니메이션 텍스처 제외"
 
 #: core/ui/settings.cpp:116
 msgid "Skip dumping video (YUV) and already updated textures"
-msgstr ""
+msgstr "영상(YUV) 텍스처와 이미 갱신된 텍스처는 덤프하지 않습니다"
 
 #: core/ui/settings.cpp:120
 msgid "Log to File"
-msgstr ""
+msgstr "파일에 로그 기록"
 
 #: core/ui/settings.cpp:123
 msgid "Log debug information to flycast.log"
-msgstr ""
+msgstr "디버그 정보를 flycast.log에 기록합니다"
 
 #: core/ui/settings.cpp:125
 msgid "Automatically Report Crashes"
-msgstr ""
+msgstr "충돌 자동 보고"
 
 #: core/ui/settings.cpp:126
 msgid "Automatically upload crash reports to sentry.io to help in troubleshooting. No personal information is included."
-msgstr ""
+msgstr "문제 해결을 돕기 위해 충돌 보고서를 sentry.io에 자동으로 업로드합니다. 개인 정보는 포함되지 않습니다."
 
 #: core/ui/settings.cpp:131
 msgid "Lua Scripting"
-msgstr ""
+msgstr "Lua 스크립트"
 
 #: core/ui/settings.cpp:133
 msgid "Lua Filename"
-msgstr ""
+msgstr "Lua 파일 이름"
 
 #: core/ui/settings.cpp:135
 msgid "Specify lua filename to use. Should be located in Flycast config folder. Defaults to flycast.lua when empty."
-msgstr ""
+msgstr "사용할 Lua 파일 이름을 지정합니다. Flycast 설정 폴더에 있어야 합니다. 비워 두면 flycast.lua를 사용합니다."
 
 #: core/ui/settings.cpp:281
 msgid "General"
-msgstr ""
+msgstr "일반"
 
 #: core/ui/settings.cpp:287
 msgid "Controls"
-msgstr ""
+msgstr "컨트롤"
 
 #: core/ui/settings.cpp:293
 msgid "Video"
-msgstr ""
+msgstr "비디오"
 
 #: core/ui/settings.cpp:299
 msgid "Audio"
-msgstr ""
+msgstr "오디오"
 
 #: core/ui/settings.cpp:305
 msgid "Network"
-msgstr ""
+msgstr "네트워크"
 
 #: core/ui/settings.cpp:325
 msgid "About"
-msgstr ""
+msgstr "정보"
 
 #: core/ui/gui_util.cpp:120
 msgid "Storage"
-msgstr ""
+msgstr "저장소"
 
 #: core/ui/gui_util.cpp:132
 msgid ".. Up to Parent Folder"
-msgstr ""
+msgstr ".. 상위 폴더로"
 
 #: core/ui/gui_util.cpp:170
 msgid "Select Current Folder"
-msgstr ""
+msgstr "현재 폴더 선택"
 
 #: core/ui/gui_util.cpp:229
 msgid "(?)"
-msgstr ""
+msgstr "(?)"
 
 #: core/ui/vgamepad.cpp:79
 msgid "Reset"
-msgstr ""
+msgstr "초기화"
 
 #: core/ui/settings_network.cpp:28
 msgid "Network Type"
-msgstr ""
+msgstr "네트워크 종류"
 
 #: core/ui/settings_network.cpp:42
 msgid "Use native Dreamcast online features using the modem or Broadband Adapter"
-msgstr ""
+msgstr "모뎀 또는 브로드밴드 어댑터를 이용해 드림캐스트 자체 온라인 기능을 사용합니다"
 
 #: core/ui/settings_network.cpp:46
 msgid "Enable networking using GGPO"
-msgstr ""
+msgstr "GGPO를 이용한 네트워크 플레이를 사용합니다"
 
 #: core/ui/settings_network.cpp:50
 msgid "Enable networking for supported Naomi and Atomiswave games"
-msgstr ""
+msgstr "지원하는 Naomi 및 Atomiswave 게임의 네트워크 플레이를 사용합니다"
 
 #: core/ui/settings_network.cpp:52
 msgid "Battle Cable"
-msgstr ""
+msgstr "대전 케이블"
 
 #: core/ui/settings_network.cpp:54
 msgid "Emulate the Taisen (Battle) null modem cable for games that support it"
-msgstr ""
+msgstr "지원하는 게임에서 대전(Taisen) 널 모뎀 케이블을 에뮬레이트합니다"
 
 #: core/ui/settings_network.cpp:74
 msgid "Configuration"
-msgstr ""
+msgstr "구성"
 
 #: core/ui/settings_network.cpp:80
 msgid "Play as Player 1"
-msgstr ""
+msgstr "플레이어 1로 플레이"
 
 #: core/ui/settings_network.cpp:81
 msgid "Deselect to play as player 2"
-msgstr ""
+msgstr "선택을 해제하면 플레이어 2로 플레이합니다"
 
 #: core/ui/settings_network.cpp:82 core/ui/settings_network.cpp:208
 msgid "Peer"
-msgstr ""
+msgstr "상대"
 
 #: core/ui/settings_network.cpp:84
 msgid "Your peer IP address and optional port"
-msgstr ""
+msgstr "상대의 IP 주소와 포트(선택 사항)"
 
 #: core/ui/settings_network.cpp:85
 msgid "Frame Delay"
-msgstr ""
+msgstr "프레임 지연"
 
 #: core/ui/settings_network.cpp:86
 msgid "Sets Frame Delay, advisable for sessions with ping >100 ms"
-msgstr ""
+msgstr "프레임 지연을 설정합니다. 핑이 100ms를 넘는 경우 권장합니다"
 
 #: core/ui/settings_network.cpp:88
 msgid "Left Thumbstick:"
-msgstr ""
+msgstr "왼쪽 스틱:"
 
 #: core/ui/settings_network.cpp:89
 msgid "Left thumbstick not used"
-msgstr ""
+msgstr "왼쪽 스틱을 사용하지 않습니다"
 
 #: core/ui/settings_network.cpp:91
 msgid "Horizontal"
-msgstr ""
+msgstr "가로축"
 
 #: core/ui/settings_network.cpp:91
 msgid "Use the left thumbstick horizontal axis only"
-msgstr ""
+msgstr "왼쪽 스틱의 가로축만 사용합니다"
 
 #: core/ui/settings_network.cpp:93
 msgid "Full"
-msgstr ""
+msgstr "전체"
 
 #: core/ui/settings_network.cpp:93
 msgid "Use the left thumbstick horizontal and vertical axes"
-msgstr ""
+msgstr "왼쪽 스틱의 가로축과 세로축을 모두 사용합니다"
 
 #: core/ui/settings_network.cpp:95
 msgid "Enable Chat"
-msgstr ""
+msgstr "채팅 사용"
 
 #: core/ui/settings_network.cpp:95
 msgid "Open the chat window when a chat message is received"
-msgstr ""
+msgstr "채팅 메시지를 받으면 채팅 창을 엽니다"
 
 #: core/ui/settings_network.cpp:98
 msgid "Enable Chat Window Timeout"
-msgstr ""
+msgstr "채팅 창 자동 닫기"
 
 #: core/ui/settings_network.cpp:98
 msgid "Automatically close chat window after 20 seconds"
-msgstr ""
+msgstr "20초 후 채팅 창을 자동으로 닫습니다"
 
 #: core/ui/settings_network.cpp:103
 msgid "Chat Window Timeout (seconds)"
-msgstr ""
+msgstr "채팅 창 표시 시간 (초)"
 
 #: core/ui/settings_network.cpp:105
 msgid "Sets duration that chat window stays open after new message is received."
-msgstr ""
+msgstr "새 메시지를 받은 뒤 채팅 창이 열려 있는 시간을 설정합니다."
 
 #: core/ui/settings_network.cpp:109 core/ui/settings_network.cpp:201
 msgid "Network Statistics"
-msgstr ""
+msgstr "네트워크 통계"
 
 #: core/ui/settings_network.cpp:110 core/ui/settings_network.cpp:202
 msgid "Display network statistics on screen"
-msgstr ""
+msgstr "화면에 네트워크 통계를 표시합니다"
 
 #: core/ui/settings_network.cpp:115
 msgid "Network Role"
-msgstr ""
+msgstr "네트워크 역할"
 
 #: core/ui/settings_network.cpp:120
 msgid "Master"
-msgstr ""
+msgstr "마스터"
 
 #: core/ui/settings_network.cpp:122
 msgid "Create a local server for Naomi network games"
-msgstr ""
+msgstr "Naomi 네트워크 게임용 로컬 서버를 만듭니다"
 
 #: core/ui/settings_network.cpp:124
 msgid "Slave"
-msgstr ""
+msgstr "슬레이브"
 
 #: core/ui/settings_network.cpp:126
 msgid "Connect to the master server"
-msgstr ""
+msgstr "마스터 서버에 연결합니다"
 
 #: core/ui/settings_network.cpp:128
 msgid "Satellite"
-msgstr ""
+msgstr "새틀라이트"
 
 #: core/ui/settings_network.cpp:130
 msgid "Live monitor for games that support it (Virtual-On Oratorio Tangram and Club Kart)"
-msgstr ""
+msgstr "지원하는 게임의 실시간 모니터 (Virtual-On Oratorio Tangram, Club Kart)"
 
 #: core/ui/settings_network.cpp:135
 msgid "Server"
-msgstr ""
+msgstr "서버"
 
 #: core/ui/settings_network.cpp:137
 msgid "The server to connect to. Leave blank to find a server automatically on the default port"
-msgstr ""
+msgstr "연결할 서버입니다. 비워 두면 기본 포트에서 서버를 자동으로 찾습니다"
 
 #: core/ui/settings_network.cpp:141 core/ui/settings_network.cpp:213
 msgid "Local Port"
-msgstr ""
+msgstr "로컬 포트"
 
 #: core/ui/settings_network.cpp:143 core/ui/settings_network.cpp:215
 msgid "The local UDP port to use"
-msgstr ""
+msgstr "사용할 로컬 UDP 포트"
 
 #: core/ui/settings_network.cpp:166
 msgid "Match Code"
-msgstr ""
+msgstr "매치 코드"
 
 #: core/ui/settings_network.cpp:173
 msgid "Choose a unique word or number and share it with your opponent."
-msgstr ""
+msgstr "고유한 단어나 숫자를 정해서 상대에게 알려 주세요."
 
 #: core/ui/settings_network.cpp:175
 msgid "Connect"
-msgstr ""
+msgstr "연결"
 
 #: core/ui/settings_network.cpp:179
 msgid "Disconnect"
-msgstr ""
+msgstr "연결 끊기"
 
 #: core/ui/settings_network.cpp:189
 msgid "Waiting at meeting point..."
-msgstr ""
+msgstr "만남 지점에서 대기 중..."
 
 #: core/ui/settings_network.cpp:192
 msgid "Preparing game..."
-msgstr ""
+msgstr "게임 준비 중..."
 
 #: core/ui/settings_network.cpp:195
 #, c-format
 msgid "Playing %s (%s)"
-msgstr ""
+msgstr "%s 플레이 중 (%s)"
 
 #: core/ui/settings_network.cpp:205
 msgid "Manual"
-msgstr ""
+msgstr "수동"
 
 #: core/ui/settings_network.cpp:210
 msgid "The peer to connect to. Leave blank to find a player automatically on the default port"
-msgstr ""
+msgstr "연결할 상대입니다. 비워 두면 기본 포트에서 플레이어를 자동으로 찾습니다"
 
 #: core/ui/settings_network.cpp:223
 msgid "Act as Master"
-msgstr ""
+msgstr "마스터로 동작"
 
 #: core/ui/settings_network.cpp:224
 msgid "Only used for Maximum Speed. One of the peer must be master."
-msgstr ""
+msgstr "Maximum Speed에서만 사용합니다. 두 플레이어 중 한 명은 마스터여야 합니다."
 
 #: core/ui/settings_network.cpp:228
 msgid "Network Options"
-msgstr ""
+msgstr "네트워크 옵션"
 
 #: core/ui/settings_network.cpp:230
 msgid "Enable UPnP"
-msgstr ""
+msgstr "UPnP 사용"
 
 #: core/ui/settings_network.cpp:230
 msgid "Automatically configure your network router for netplay"
-msgstr ""
+msgstr "넷플레이를 위해 공유기를 자동으로 설정합니다"
 
 #: core/ui/settings_network.cpp:231
 msgid "Broadcast Digital Outputs"
-msgstr ""
+msgstr "디지털 출력 브로드캐스트"
 
 #: core/ui/settings_network.cpp:231
 msgid "Broadcast digital outputs and force-feedback state on TCP port 8000. Compatible with the \"-output network\" MAME option. Arcade games only."
-msgstr ""
+msgstr "디지털 출력과 포스 피드백 상태를 TCP 포트 8000으로 브로드캐스트합니다. MAME의 \"-output network\" 옵션과 호환됩니다. 아케이드 게임 전용입니다."
 
 #: core/ui/settings_network.cpp:236
 msgid "Broadband Adapter Emulation"
-msgstr ""
+msgstr "브로드밴드 어댑터 에뮬레이션"
 
 #: core/ui/settings_network.cpp:237
 msgid "Emulate the Ethernet Broadband Adapter (BBA) instead of the Modem"
-msgstr ""
+msgstr "모뎀 대신 이더넷 브로드밴드 어댑터(BBA)를 에뮬레이트합니다"
 
 #: core/ui/settings_network.cpp:239
 msgid "Use DCNet"
-msgstr ""
+msgstr "DCNet 사용"
 
 #: core/ui/settings_network.cpp:239
 msgid "Use the DCNet cloud service for Dreamcast Internet access."
-msgstr ""
+msgstr "드림캐스트 인터넷 접속에 DCNet 클라우드 서비스를 사용합니다."
 
 #: core/ui/settings_network.cpp:242
 msgid "ISP User Name"
-msgstr ""
+msgstr "ISP 사용자 이름"
 
 #: core/ui/settings_network.cpp:248
 msgid "The ISP user name stored in the console Flash RAM. Used by some online games as the player name. Leave blank to keep the current Flash RAM value."
-msgstr ""
+msgstr "본체 플래시 RAM에 저장된 ISP 사용자 이름입니다. 일부 온라인 게임에서 플레이어 이름으로 쓰입니다. 비워 두면 현재 플래시 RAM 값을 유지합니다."
 
 #: core/ui/settings_network.cpp:254
 msgid "DNS server name or IP address"
-msgstr ""
+msgstr "DNS 서버 이름 또는 IP 주소"
 
 #: core/ui/settings_network.cpp:260
 msgid "Multiboard Screens"
-msgstr ""
+msgstr "멀티보드 화면"
 
 #: core/ui/settings_network.cpp:262
 msgid "1 (Twin, Satellite)"
-msgstr ""
+msgstr "1 (Twin, Satellite)"
 
 #: core/ui/settings_network.cpp:262
 msgid "One screen configuration (F355 Twin, Derby Owners Club satellite)"
-msgstr ""
+msgstr "단일 화면 구성 (F355 Twin, Derby Owners Club 새틀라이트)"
 
 #: core/ui/settings_network.cpp:264
 msgid "2+ (Deluxe, Main screen)"
-msgstr ""
+msgstr "2+ (Deluxe, 메인 화면)"
 
 #: core/ui/settings_network.cpp:265
 msgid "Two or three screens configuration (Airline Pilot, Derby Owners Club main screen, F355 Deluxe, Sega Strike Fighter)"
-msgstr ""
+msgstr "2~3화면 구성 (Airline Pilot, Derby Owners Club 메인 화면, F355 Deluxe, Sega Strike Fighter)"
 
 #: core/ui/settings_about.cpp:53 core/ui/settings_about.cpp:107
 #, c-format
 msgid "Version: %s"
-msgstr ""
+msgstr "버전: %s"
 
 #: core/ui/settings_about.cpp:54
 #, c-format
 msgid "Git Hash: %s"
-msgstr ""
+msgstr "Git 해시: %s"
 
 #: core/ui/settings_about.cpp:55
 #, c-format
 msgid "Build Date: %s"
-msgstr ""
+msgstr "빌드 날짜: %s"
 
 #: core/ui/settings_about.cpp:58
 msgid "Platform"
-msgstr ""
+msgstr "플랫폼"
 
 #: core/ui/settings_about.cpp:60
 #, c-format
 msgid "CPU: %s"
-msgstr ""
+msgstr "CPU: %s"
 
 #: core/ui/settings_about.cpp:70 core/ui/settings_about.cpp:91
 msgid "Unknown"
-msgstr ""
+msgstr "알 수 없음"
 
 #: core/ui/settings_about.cpp:73
 #, c-format
 msgid "Operating System: %s"
-msgstr ""
+msgstr "운영체제: %s"
 
 #: core/ui/settings_about.cpp:85
 msgid "Windows Universal Platform"
-msgstr ""
+msgstr "Windows Universal Platform"
 
 #: core/ui/settings_about.cpp:96
 #, c-format
 msgid "JIT Status: %s"
-msgstr ""
+msgstr "JIT 상태: %s"
 
 #: core/ui/settings_about.cpp:106
 #, c-format
 msgid "Driver Name: %s"
-msgstr ""
+msgstr "드라이버 이름: %s"
 
 #: core/ui/settings_about.cpp:112
 msgid "Select a custom GPU driver"
-msgstr ""
+msgstr "사용자 지정 GPU 드라이버 선택"
 
 #: core/ui/settings_about.cpp:120
 msgid "Custom Driver:"
-msgstr ""
+msgstr "사용자 지정 드라이버:"
 
 #: core/ui/settings_about.cpp:127
 msgid "Use Default Driver"
-msgstr ""
+msgstr "기본 드라이버 사용"
 
 #: core/ui/settings_about.cpp:129 core/ui/settings_about.cpp:138
 #: core/ui/settings_about.cpp:143
 msgid "Reset Vulkan"
-msgstr ""
+msgstr "Vulkan 재설정"
 
 #: core/ui/settings_about.cpp:132
 msgid "Upload Custom Driver"
-msgstr ""
+msgstr "사용자 지정 드라이버 업로드"
 
 #: core/ui/settings_about.cpp:145
 msgid "Do you want to reset Vulkan to use new driver?"
-msgstr ""
+msgstr "새 드라이버를 사용하도록 Vulkan을 재설정하시겠습니까?"
 
 #: core/nullDC.cpp:195
 msgid "Save state failed - memory full"
-msgstr ""
+msgstr "상태 저장 실패 - 메모리 부족"
 
 #: core/nullDC.cpp:222
 msgid "Cannot open save file"
-msgstr ""
+msgstr "저장 파일을 열 수 없습니다"
 
 #: core/nullDC.cpp:250
 msgid "State saved"
-msgstr ""
+msgstr "상태를 저장했습니다"
 
 #: core/nullDC.cpp:255
 msgid "Error saving state"
-msgstr ""
+msgstr "상태 저장 중 오류가 발생했습니다"
 
 #: core/nullDC.cpp:290
 msgid "Save state not found"
-msgstr ""
+msgstr "저장된 상태가 없습니다"
 
 #: core/nullDC.cpp:330 core/nullDC.cpp:352 core/nullDC.cpp:366
 msgid "Failed to load state"
-msgstr ""
+msgstr "상태를 불러오지 못했습니다"
 
 #: core/nullDC.cpp:330
 msgid "Not enough memory"
-msgstr ""
+msgstr "메모리가 부족합니다"
 
 #: core/nullDC.cpp:352
 msgid "I/O error"
-msgstr ""
+msgstr "입출력 오류"
 
 #: core/network/dcnet.cpp:70
 msgid "Connected to DCNet with modem"
-msgstr ""
+msgstr "모뎀으로 DCNet에 연결되었습니다"
 
 #: core/network/dcnet.cpp:246
 msgid "Connected to DCNet with Ethernet"
-msgstr ""
+msgstr "이더넷으로 DCNet에 연결되었습니다"
 
 #: core/network/dcnet.cpp:628
 msgid "DCNet disconnected"
-msgstr ""
+msgstr "DCNet 연결이 끊어졌습니다"
 
 #: core/network/dcnet.cpp:754
 msgid "Host not found"
-msgstr ""
+msgstr "호스트를 찾을 수 없습니다"
 
 #: core/network/dcnet.cpp:798
 msgid "Can't connect to DCNet"
-msgstr ""
+msgstr "DCNet에 연결할 수 없습니다"
 
 #: core/network/ggpo.cpp:221
 msgid "Connected to peer"
-msgstr ""
+msgstr "상대와 연결되었습니다"
 
 #: core/network/ggpo.cpp:225
 msgid "Synchronizing with peer"
-msgstr ""
+msgstr "상대와 동기화하는 중"
 
 #: core/network/ggpo.cpp:229
 msgid "Synchronized with peer"
-msgstr ""
+msgstr "상대와 동기화되었습니다"
 
 #: core/network/ggpo.cpp:233
 msgid "Running"
-msgstr ""
+msgstr "실행 중"
 
 #: core/network/ggpo.cpp:238
 msgid "Disconnected from peer"
-msgstr ""
+msgstr "상대와 연결이 끊어졌습니다"
 
 #: core/network/ggpo.cpp:247
 msgid "Connection interrupted"
-msgstr ""
+msgstr "연결이 중단되었습니다"
 
 #: core/network/ggpo.cpp:251
 msgid "Connection resumed"
-msgstr ""
+msgstr "연결이 재개되었습니다"
 
 #: core/network/null_modem.h:173
 msgid "Network connected"
-msgstr ""
+msgstr "네트워크에 연결되었습니다"
 
 #: core/network/ice.cpp:121
 msgid "Game not supported"
-msgstr ""
+msgstr "지원하지 않는 게임입니다"
 
 #: core/network/ice.cpp:237
 msgid "Connection to lobby failed:"
-msgstr ""
+msgstr "로비 연결 실패:"
 
 #: core/network/ice.cpp:444
 msgid "Connection failed"
-msgstr ""
+msgstr "연결에 실패했습니다"
 
 #: core/network/ice.cpp:475
 msgid "Direct peer to peer"
-msgstr ""
+msgstr "P2P 직접 연결"
 
 #: core/network/ice.cpp:477
 msgid "Using relay"
-msgstr ""
+msgstr "릴레이 사용 중"
 
 #: core/network/ice.cpp:481
 msgid "NAT"
-msgstr ""
+msgstr "NAT"
 
 #: core/network/ice.cpp:490 core/network/ice.cpp:508
 msgid "Connection lost"
-msgstr ""
+msgstr "연결이 끊어졌습니다"
 
 #: core/network/naomi_network.cpp:103
 msgid "Waiting for players..."
-msgstr ""
+msgstr "플레이어를 기다리는 중..."
 
 #: core/network/naomi_network.cpp:106
 #, c-format
 msgid "%d player connected. Waiting..."
 msgid_plural "%d players connected. Waiting..."
-msgstr[0] ""
+msgstr[0] "플레이어 %d명 연결됨. 대기 중..."
 
 #: core/network/naomi_network.cpp:131
 msgid "Starting game"
-msgstr ""
+msgstr "게임을 시작합니다"
 
 #: core/network/naomi_network.cpp:136
 msgid "No player connected"
-msgstr ""
+msgstr "연결된 플레이어가 없습니다"
 
 #: core/network/naomi_network.cpp:170
 msgid "Connecting to server"
-msgstr ""
+msgstr "서버에 연결하는 중"
 
 #: core/network/naomi_network.cpp:254
 #, c-format
 msgid "Connected as slot %d"
-msgstr ""
+msgstr "슬롯 %d번으로 연결되었습니다"
 
 #: core/rend/dx9/d3d_renderer.cpp:320
 msgid "DirectX 9 doesn't support Naomi 2 games. Select a different graphics API"
-msgstr ""
+msgstr "DirectX 9은 Naomi 2 게임을 지원하지 않습니다. 다른 그래픽 API를 선택해 주세요"
 
 #: core/rend/vulkan/adreno.cpp:154
 msgid "Can't open zip file"
-msgstr ""
+msgstr "zip 파일을 열 수 없습니다"
 
 #: core/rend/vulkan/adreno.cpp:157
 msgid "Invalid zip file"
-msgstr ""
+msgstr "잘못된 zip 파일입니다"
 
 #: core/rend/vulkan/adreno.cpp:185 core/rend/vulkan/adreno.cpp:203
 msgid "Can't save files"
-msgstr ""
+msgstr "파일을 저장할 수 없습니다"
 
 #: core/rend/vulkan/adreno.cpp:195
 msgid "Can't read zip"
-msgstr ""
+msgstr "zip 파일을 읽을 수 없습니다"
 
 #: core/rend/gles/gles.cpp:700
 msgid "OpenGL shader compilation failed"
-msgstr ""
+msgstr "OpenGL 셰이더 컴파일에 실패했습니다"
 
 #: core/rend/gles/gles.cpp:1065
 msgid "OpenGL ES 3.0+ required for Naomi 2"
-msgstr ""
+msgstr "Naomi 2를 실행하려면 OpenGL ES 3.0 이상이 필요합니다"
 
 #: core/emulator.cpp:599
 #, c-format
 msgid "No BIOS file found in %s"
-msgstr ""
+msgstr "%s에서 BIOS 파일을 찾을 수 없습니다"
 
 #: core/emulator.cpp:615
 msgid "This game requires a real BIOS"
-msgstr ""
+msgstr "이 게임은 실제 BIOS가 필요합니다"
 
 #: core/emulator.cpp:665
 msgid "Widescreen cheat activated"
-msgstr ""
+msgstr "와이드스크린 치트가 활성화되었습니다"
 
 #: core/input/virtual_gamepad.h:41
 msgid "Virtual Gamepad"
-msgstr ""
+msgstr "가상 게임패드"
 
 #: core/input/mouse.h:83
 msgid "Left Button"
-msgstr ""
+msgstr "왼쪽 버튼"
 
 #: core/input/mouse.h:85
 msgid "Right Button"
-msgstr ""
+msgstr "오른쪽 버튼"
 
 #: core/input/mouse.h:87
 msgid "Middle Button"
-msgstr ""
+msgstr "가운데 버튼"
 
 #: core/input/mouse.h:130
 msgid "Touch Mouse"
-msgstr ""
+msgstr "터치 마우스"
 
 #: core/wsi/switcher.cpp:98
 msgid "Cannot initialize the graphics API"
-msgstr ""
+msgstr "그래픽 API를 초기화할 수 없습니다"
 
 #: shell/libretro/libretro.cpp:2157
 msgid "Cannot run without JIT"
-msgstr ""
+msgstr "JIT 없이는 실행할 수 없습니다"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:105
 msgid "DPad Center"
-msgstr ""
+msgstr "방향키 가운데"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:133
 msgid "Select"
-msgstr ""
+msgstr "Select"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:135
 msgid "Mode"
-msgstr ""
+msgstr "Mode"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:163
 msgid "Hat X"
-msgstr ""
+msgstr "Hat X"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:165
 msgid "Hat Y"
-msgstr ""
+msgstr "Hat Y"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:167
 msgid "Gas"
-msgstr ""
+msgstr "액셀"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:169
 msgid "Brake"
-msgstr ""
+msgstr "브레이크"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:171
 msgid "Rudder"
-msgstr ""
+msgstr "러더"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:173
 msgid "Wheel"
-msgstr ""
+msgstr "핸들"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_gamepad.h:175
 msgid "Throttle"
-msgstr ""
+msgstr "스로틀"
 
 #: shell/android-studio/flycast/src/main/jni/src/Android.cpp:173
 msgid "Memory initialization failed"
-msgstr ""
+msgstr "메모리 초기화에 실패했습니다"
 
 #: shell/android-studio/flycast/src/main/jni/src/android_storage.h:198
 #, c-format
 msgid "Storage access failed: %s"
-msgstr ""
+msgstr "저장소 접근 실패: %s"
 
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:147
 msgid "MFi Gamepad"
-msgstr ""
+msgstr "MFi 게임패드"
 
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:361
 msgid "Options"
-msgstr ""
+msgstr "Options"
 
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:363
 msgid "Home"
-msgstr ""
+msgstr "Home"
 
 #: shell/apple/emulator-ios/emulator/ios_gamepad.h:377
 msgid "Share"
-msgstr ""
+msgstr "Share"
 
 #: shell/switch/switch_main.cpp:86
 msgid "Not supported on Switch"
-msgstr ""
+msgstr "스위치에서는 지원하지 않습니다"
 
+#: core/ui/settings_controls.cpp:265
+msgid "Button 9"
+msgstr "버튼 9"

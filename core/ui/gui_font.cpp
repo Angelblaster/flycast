@@ -22,6 +22,9 @@
 #include "oslib/resources.h"
 #include "IconsFontAwesome6.h"
 #include "imgui/misc/freetype/imgui_freetype.h"
+#ifdef __SWITCH__
+#include "nswitch.h"
+#endif
 
 ImFont *boldFont;
 
@@ -426,7 +429,51 @@ void gui_loadFonts()
 		"/system/fonts/NotoSansCJK-Medium.ttc",
 		"/system/fonts/NotoSansCJK-Regular.ttc"
 	}, .size=fontSize * 1.05f });
-	
+
+#elif defined(__SWITCH__)
+	// Use the console's built-in shared fonts for Korean, Japanese and Chinese glyphs.
+	// The font data lives in shared memory mapped by the pl service, which must stay
+	// initialized as long as the fonts are in use: plExit() is intentionally never called.
+	static const bool plInited = R_SUCCEEDED(plInitialize(PlServiceType_User));
+	if (plInited)
+	{
+		const std::string locale = i18n::getCurrentLocale();
+		std::vector<PlSharedFontType> fontTypes;
+		if (locale.rfind("ko", 0) == 0)
+			fontTypes = { PlSharedFontType_KO, PlSharedFontType_Standard, PlSharedFontType_ChineseSimplified,
+					PlSharedFontType_ExtChineseSimplified, PlSharedFontType_ChineseTraditional };
+		else if (locale.rfind("zh_TW", 0) == 0 || locale.rfind("zh_HK", 0) == 0)
+			fontTypes = { PlSharedFontType_ChineseTraditional, PlSharedFontType_Standard, PlSharedFontType_KO,
+					PlSharedFontType_ChineseSimplified, PlSharedFontType_ExtChineseSimplified };
+		else if (locale.rfind("zh", 0) == 0)
+			fontTypes = { PlSharedFontType_ChineseSimplified, PlSharedFontType_ExtChineseSimplified, PlSharedFontType_Standard,
+					PlSharedFontType_ChineseTraditional, PlSharedFontType_KO };
+		else
+			fontTypes = { PlSharedFontType_Standard, PlSharedFontType_KO, PlSharedFontType_ChineseSimplified,
+					PlSharedFontType_ExtChineseSimplified, PlSharedFontType_ChineseTraditional };
+
+		// Nintendo's UD fonts are larger than Roboto at the same pixel size
+		const float cjkSize = fontSize * 0.9f;
+		static ImWchar faRanges[] = { ICON_MIN_FA, ICON_MAX_FA, 0 };
+		for (PlSharedFontType type : fontTypes)
+		{
+			PlFontData fontData{};
+			if (R_FAILED(plGetSharedFontByType(&fontData, type)) || fontData.address == nullptr || fontData.size == 0)
+				continue;
+			ImFontConfig cfg = fontConfig;
+			cfg.FontDataOwnedByAtlas = false;
+			cfg.GlyphExcludeRanges = faRanges;
+			io.Fonts->AddFontFromMemoryTTF(fontData.address, (int)fontData.size, cjkSize, &cfg);
+
+			// No bold variant available: embolden the regular font
+			ImFontConfig boldCfg = boldFontConfig;
+			boldCfg.FontDataOwnedByAtlas = false;
+			boldCfg.GlyphExcludeRanges = faRanges;
+			boldCfg.FontLoaderFlags |= ImGuiFreeTypeLoaderFlags_Bold;
+			io.Fonts->AddFontFromMemoryTTF(fontData.address, (int)fontData.size, cjkSize, &boldCfg);
+		}
+	}
+
 #elif defined(__linux__)
 	std::string emojiPath = getFontPath("Noto Color Emoji");
 	if (!emojiPath.empty())

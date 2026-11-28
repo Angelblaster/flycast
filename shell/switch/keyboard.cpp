@@ -18,6 +18,7 @@
 */
 #include "nswitch.h"
 #include "imgui.h"
+#include "oslib/i18n.h"
 #include <string>
 
 //
@@ -46,7 +47,7 @@ bool switchEditText(char *value, size_t capacity, ImGuiInputTextFlags flags, boo
 		swkbdConfigSetReturnButtonFlag(&kbdConfig, multiline);
 	}
 
-	swkbdConfigSetOkButtonText(&kbdConfig, "Submit");
+	swkbdConfigSetOkButtonText(&kbdConfig, i18n::T("OK"));
 	//swkbdConfigSetGuideText(&kbdConfig, "Hint");	// Text displayed in gray when field is empty TODO?
 	//swkbdConfigSetTextCheckCallback(&kbdConfig, validate_text);
 
