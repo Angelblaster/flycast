@@ -357,10 +357,10 @@ static void reios_sys_misc()
 			if (gdr::isLoaded()) {
 				// just restart the game
 				p_sh4rcb->cntx.pc = 0xa0000000;
-				os_notify("Reboot to BIOS", 5000);
+				os_notify("BIOS로 재부팅", 5000);
 			}
 			else {
-				throw FlycastException("Reboot to BIOS");
+				throw FlycastException("BIOS로 재부팅");
 			}
 		}
 		break;
@@ -653,7 +653,7 @@ static void reios_boot()
 	if (extension == "elf")
 	{
 		if (!reios_loadElf(settings.content.path))
-			throw FlycastException(std::string("Failed to open ELF ") + settings.content.path);
+			throw FlycastException(std::string("ELF 파일을 열 수 없습니다: ") + settings.content.path);
 		reios_setup_state(0x8C010000);
 	}
 	else {
@@ -662,7 +662,7 @@ static void reios_boot()
 			char bootfile[sizeof(ip_meta.boot_filename) + 1] = {0};
 			memcpy(bootfile, ip_meta.boot_filename, sizeof(ip_meta.boot_filename));
 			if (bootfile[0] == '\0' || !reios_locate_bootfile(bootfile))
-				throw FlycastException(std::string("Failed to locate bootfile ") + bootfile);
+				throw FlycastException(std::string("부트 파일을 찾을 수 없습니다: ") + bootfile);
 			reios_setup_state(0xac008300);
 		}
 		else {
@@ -675,13 +675,13 @@ static void reios_boot()
 			u32 data_size = 4;
 			u32* sz = (u32*)CurrentCartridge->GetPtr(0x368, data_size);
 			if (sz == nullptr || data_size != 4)
-				throw FlycastException("Naomi boot failure");
+				throw FlycastException("Naomi 부팅 실패");
 
 			const u32 size = *sz;
 
 			data_size = 1;
 			if (size > RAM_SIZE || CurrentCartridge->GetPtr(size - 1, data_size) == nullptr)
-				throw FlycastException("Invalid cart size");
+				throw FlycastException("잘못된 카트리지 크기입니다");
 
 			data_size = size;
 			WriteMemBlock_nommu_ptr(0x0c020000, (u32*)CurrentCartridge->GetPtr(0, data_size), size);

@@ -9,7 +9,7 @@ Disc* load_gdi(const char* file, std::vector<u8> *digest)
 	if (t == nullptr)
 	{
 		WARN_LOG(COMMON, "Cannot open file '%s' errno %d", file, errno);
-		throw FlycastException(std::string("Cannot open GDI file ") + file);
+		throw FlycastException(std::string("GDI 파일을 열 수 없습니다: ") + file);
 	}
 
 	hostfs::FileInfo fileInfo = hostfs::storage().getFileInfo(file);
@@ -20,7 +20,7 @@ Disc* load_gdi(const char* file, std::vector<u8> *digest)
 	if (gdi_len >= sizeof(gdi_data))
 	{
 		std::fclose(t);
-		throw FlycastException("GDI file too big");
+		throw FlycastException("GDI 파일이 너무 큽니다");
 	}
 
 	if (std::fread(gdi_data, 1, gdi_len, t) != gdi_len)
@@ -32,7 +32,7 @@ Disc* load_gdi(const char* file, std::vector<u8> *digest)
 	u32 iso_tc = 0;
 	gdi >> iso_tc;
 	if (iso_tc == 0)
-		throw FlycastException("GDI: empty or invalid GDI file");
+		throw FlycastException("GDI: 비어 있거나 잘못된 GDI 파일입니다");
 
 	INFO_LOG(GDROM, "GDI : %d tracks", iso_tc);
 
@@ -91,7 +91,7 @@ Disc* load_gdi(const char* file, std::vector<u8> *digest)
 			if (file == nullptr)
 			{
 				delete disc;
-				throw FlycastException("GDI file: Cannot open track " + path);
+				throw FlycastException("GDI 파일: 트랙을 열 수 없습니다: " + path);
 			}
 			if (digest != nullptr)
 				md5.add(file);
@@ -106,7 +106,7 @@ Disc* load_gdi(const char* file, std::vector<u8> *digest)
 
 	if (disc->tracks.size() < 3) {
 		delete disc;
-		throw FlycastException("GDI parse error: less than 3 tracks");
+		throw FlycastException("GDI 분석 오류: 트랙이 3개 미만입니다");
 	}
 	disc->FillGDSession();
 	if (digest != nullptr)

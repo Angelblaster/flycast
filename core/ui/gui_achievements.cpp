@@ -280,7 +280,7 @@ void achievementList()
 	ImGui::Begin("##achievements", nullptr, ImGuiWindowFlags_NoDecoration | ImGuiWindowFlags_AlwaysAutoResize);
 
 	{
-		float w = ImGui::GetWindowContentRegionMax().x - ImGui::CalcTextSize("Close").x - ImGui::GetStyle().ItemSpacing.x * 2 - ImGui::GetStyle().WindowPadding.x
+		float w = ImGui::GetWindowContentRegionMax().x - ImGui::CalcTextSize("닫기").x - ImGui::GetStyle().ItemSpacing.x * 2 - ImGui::GetStyle().WindowPadding.x
 				- uiScaled(80.f + 20.f * 2);	// image width and button frame padding
 		Game game = getCurrentGame();
 		ImguiFileTexture tex(game.image);
@@ -298,12 +298,12 @@ void achievementList()
 			ImGui::TextWrapped("%s", ss.str().c_str());
 		}
 		if (settings.raHardcoreMode)
-			ImGui::Text("Hardcore Mode");
+			ImGui::Text("하드코어 모드");
 		ImGui::EndChild();
 
 		ImGui::SameLine();
 		ImguiStyleVar _(ImGuiStyleVar_FramePadding, ScaledVec2(20, 8));
-		if (ImGui::Button("Close"))
+		if (ImGui::Button("닫기"))
 			gui_setState(GuiState::Commands);
     }
 
@@ -325,7 +325,7 @@ void achievementList()
 					ImGui::Text(ICON_FA_LOCK_OPEN);
 				ImGui::SameLine();
 				ImGui::PushFont(largeFont);
-				ImGui::Text("%s", category.c_str());
+				ImGui::Text("%s", koDisplayName(category).c_str());
 				ImGui::PopFont();
 				ImGui::Unindent(uiScaled(10));
 			}

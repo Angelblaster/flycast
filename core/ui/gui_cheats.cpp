@@ -40,14 +40,14 @@ static void addCheat()
 			ImguiStyleVar _(ImGuiStyleVar_FramePadding, ScaledVec2(20, 8));
 			ImGui::AlignTextToFramePadding();
 			ImGui::Indent(uiScaled(10));
-			ImGui::Text("ADD CHEAT");
+			ImGui::Text("치트 추가");
 
-			ImGui::SameLine(ImGui::GetWindowContentRegionMax().x - ImGui::CalcTextSize("Cancel").x - ImGui::GetStyle().FramePadding.x * 4.f
-				- ImGui::CalcTextSize("OK").x - ImGui::GetStyle().ItemSpacing.x);
-			if (ImGui::Button("Cancel"))
+			ImGui::SameLine(ImGui::GetWindowContentRegionMax().x - ImGui::CalcTextSize("취소").x - ImGui::GetStyle().FramePadding.x * 4.f
+				- ImGui::CalcTextSize("확인").x - ImGui::GetStyle().ItemSpacing.x);
+			if (ImGui::Button("취소"))
 				ImGui::CloseCurrentPopup();
 			ImGui::SameLine();
-			if (ImGui::Button("OK"))
+			if (ImGui::Button("확인"))
 			{
 				try {
 					cheatManager.addGameSharkCheat(cheatName, cheatCode);
@@ -64,8 +64,8 @@ static void addCheat()
 
 		ImGui::BeginChild(ImGui::GetID("input"), ImVec2(0, 0), ImGuiChildFlags_Border, ImGuiWindowFlags_NavFlattened);
 		{
-			ImGui::InputText("Name", cheatName, sizeof(cheatName), 0, nullptr, nullptr);
-			ImGui::InputTextMultiline("Code", cheatCode, sizeof(cheatCode), ImVec2(0, ImGui::GetTextLineHeight() * 8), 0, nullptr, nullptr);
+			ImGui::InputText("이름", cheatName, sizeof(cheatName), 0, nullptr, nullptr);
+			ImGui::InputTextMultiline("코드", cheatCode, sizeof(cheatCode), ImVec2(0, ImGui::GetTextLineHeight() * 8), 0, nullptr, nullptr);
 		}
 		ImGui::EndChild();
 		ImGui::EndPopup();
@@ -88,32 +88,32 @@ void gui_cheats()
     ImGui::Begin("##main", nullptr, ImGuiWindowFlags_NoResize | ImGuiWindowFlags_NoTitleBar
     		| ImGuiWindowFlags_NoMove | ImGuiWindowFlags_AlwaysAutoResize);
 
-	const char *title = "Select a cheat file";
+	const char *title = "치트 파일 선택";
     {
 		ImguiStyleVar _(ImGuiStyleVar_FramePadding, ScaledVec2(20, 8));
 		ImGui::AlignTextToFramePadding();
 		ImGui::Indent(uiScaled(10));
-		ImGui::Text(ICON_FA_MASK "  CHEATS");
+		ImGui::Text(ICON_FA_MASK "  치트");
 
-		ImGui::SameLine(ImGui::GetWindowContentRegionMax().x - ImGui::CalcTextSize("Add").x  - ImGui::CalcTextSize("Close").x - ImGui::GetStyle().FramePadding.x * 6.f
-			- ImGui::CalcTextSize("Load").x - ImGui::GetStyle().ItemSpacing.x * 2);
-		if (ImGui::Button("Add"))
+		ImGui::SameLine(ImGui::GetWindowContentRegionMax().x - ImGui::CalcTextSize("추가").x  - ImGui::CalcTextSize("닫기").x - ImGui::GetStyle().FramePadding.x * 6.f
+			- ImGui::CalcTextSize("불러오기").x - ImGui::GetStyle().ItemSpacing.x * 2);
+		if (ImGui::Button("추가"))
 			ImGui::OpenPopup("addCheat");
 		addCheat();
 		ImGui::SameLine();
 #ifdef __ANDROID__
-		if (ImGui::Button("Load"))
+		if (ImGui::Button("불러오기"))
 		{
 			if (!hostfs::addStorage(false, true, title, cheatFileSelected))
 				ImGui::OpenPopup(title);
 		}
 #else
-		if (ImGui::Button("Load"))
+		if (ImGui::Button("불러오기"))
 			ImGui::OpenPopup(title);
 #endif
 
 		ImGui::SameLine();
-		if (ImGui::Button("Close"))
+		if (ImGui::Button("닫기"))
 			gui_setState(GuiState::Commands);
 
 		ImGui::Unindent(uiScaled(10));
@@ -127,7 +127,7 @@ void gui_cheats()
 	ImGui::BeginChild(ImGui::GetID("cheats"), ImVec2(0, 0), ImGuiChildFlags_Border, ImGuiWindowFlags_DragScrolling | ImGuiWindowFlags_NavFlattened);
     {
 		if (cheatManager.cheatCount() == 0)
-			ImGui::Text("(No cheat loaded)");
+			ImGui::Text("(불러온 치트 없음)");
 		else
 			for (size_t i = 0; i < cheatManager.cheatCount(); i++)
 			{

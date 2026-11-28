@@ -31,6 +31,7 @@
 #include "stdclass.h"
 #include "rend/osd.h"
 #include <stb_image.h>
+#include <unordered_map>
 
 static std::string select_current_directory = "**home**";
 static std::vector<hostfs::FileInfo> subfolders;
@@ -112,7 +113,7 @@ void select_file_popup(const char *prompt, StringCallback callback,
 		if (!error_message.empty())
 			title = error_message;
 		else if (select_current_directory.empty())
-			title = "Storage";
+			title = "저장소";
 		else
 			title = select_current_directory;
 
@@ -124,7 +125,7 @@ void select_file_popup(const char *prompt, StringCallback callback,
 
 			if (!select_current_directory.empty() && select_current_directory != "/")
 			{
-				if (ImGui::Selectable(".. Up to Parent Folder"))
+				if (ImGui::Selectable(".. 상위 폴더로"))
 				{
 					subfolders_read = false;
 					select_current_directory = hostfs::storage().getParentPath(select_current_directory);
@@ -162,7 +163,7 @@ void select_file_popup(const char *prompt, StringCallback callback,
 		ImGui::EndChild();
 		if (!selectFile)
 		{
-			if (ImGui::Button("Select Current Folder", ScaledVec2(0, 30)))
+			if (ImGui::Button("현재 폴더 선택", ScaledVec2(0, 30)))
 			{
 				if (callback(false, select_current_directory))
 				{
@@ -172,7 +173,7 @@ void select_file_popup(const char *prompt, StringCallback callback,
 			}
 			ImGui::SameLine();
 		}
-		if (ImGui::Button("Cancel", ScaledVec2(0, 30)))
+		if (ImGui::Button("취소", ScaledVec2(0, 30)))
 		{
 			subfolders_read = false;
 			callback(true, "");
@@ -1049,4 +1050,28 @@ std::string middleEllipsis(const std::string& s, float width)
 		else
 			l += d;
 	}
+}
+
+std::string koDisplayName(const std::string& name)
+{
+	static const std::unordered_map<std::string, std::string> names {
+		{ "Keyboard", "키보드" },
+		{ "Mouse", "마우스" },
+		{ "Default Mouse", "기본 마우스" },
+		{ "Touch Mouse", "터치 마우스" },
+		{ "Virtual Gamepad", "가상 게임패드" },
+		{ "Locked", "미달성" },
+		{ "Unlocked", "달성" },
+		{ "Recently Unlocked", "최근 달성" },
+		{ "Active Challenges", "진행 중인 도전" },
+		{ "Almost There", "달성 임박" },
+		{ "Unofficial", "비공식" },
+		{ "Unsupported", "미지원" },
+	};
+	auto it = names.find(name);
+	if (it != names.end())
+		return it->second;
+	if (name.rfind("Mouse ", 0) == 0)
+		return "마우스 " + name.substr(6);
+	return name;
 }

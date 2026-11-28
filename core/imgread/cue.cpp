@@ -53,7 +53,7 @@ Disc* cue_parse(const char* file, std::vector<u8> *digest)
 	if (fsource == nullptr)
 	{
 		WARN_LOG(COMMON, "Cannot open file '%s' errno %d", file, errno);
-		throw FlycastException(std::string("Cannot open CUE file ") + file);
+		throw FlycastException(std::string("CUE 파일을 열 수 없습니다: ") + file);
 	}
 
 	hostfs::FileInfo fileInfo = hostfs::storage().getFileInfo(file);
@@ -64,7 +64,7 @@ Disc* cue_parse(const char* file, std::vector<u8> *digest)
 	if (cue_len >= sizeof(cue_data))
 	{
 		std::fclose(fsource);
-		throw FlycastException("CUE parse error: CUE file too big");
+		throw FlycastException("CUE 분석 오류: CUE 파일이 너무 큽니다");
 	}
 
 	if (std::fread(cue_data, 1, cue_len, fsource) != cue_len)
@@ -178,14 +178,14 @@ Disc* cue_parse(const char* file, std::vector<u8> *digest)
 				if (track_file == nullptr)
 				{
 					delete disc;
-					throw FlycastException("CUE file: cannot open track " + path);
+					throw FlycastException("CUE 파일: 트랙을 열 수 없습니다: " + path);
 				}
 				u32 sector_size = getSectorSize(track_type);
 				if (sector_size == 0)
 				{
 					std::fclose(track_file);
 					delete disc;
-					throw FlycastException("CUE file: track has unknown sector type: " + track_type);
+					throw FlycastException("CUE 파일: 트랙의 섹터 형식을 알 수 없습니다: " + track_type);
 				}
 				fileInfo = hostfs::storage().getFileInfo(path);
 				if (fileInfo.size % sector_size != 0)
@@ -218,14 +218,14 @@ Disc* cue_parse(const char* file, std::vector<u8> *digest)
 	if (disc->tracks.empty())
 	{
 		delete disc;
-		throw FlycastException("CUE parse error: failed to parse or invalid file with 0 tracks");
+		throw FlycastException("CUE 분석 오류: 분석에 실패했거나 트랙이 없는 잘못된 파일입니다");
 	}
 
 	if (session_number == 0)
 	{
 		if (disc->tracks.size() < 3) {
 			delete disc;
-			throw FlycastException("CUE parse error: less than 3 tracks");
+			throw FlycastException("CUE 분석 오류: 트랙이 3개 미만입니다");
 		}
 		disc->FillGDSession();
 	}

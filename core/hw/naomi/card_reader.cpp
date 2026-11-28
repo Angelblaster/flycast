@@ -287,7 +287,7 @@ protected:
 		case CARD_EJECT:
 			NOTICE_LOG(NAOMI, "Card ejected");
 			if (cardInserted)
-				os_notify("Card ejected", 2000);
+				os_notify("카드가 배출되었습니다", 2000);
 			cardInserted = false;
 			status1 = getStatus1();
 			break;
@@ -581,7 +581,7 @@ private:
 		case CARD_EJECT:
 			NOTICE_LOG(NAOMI, "Card ejected");
 			if (cardInserted)
-				os_notify("Card ejected", 2000);
+				os_notify("카드가 배출되었습니다", 2000);
 			cardInserted = false;
 			break;
 		case CARD_NEW:

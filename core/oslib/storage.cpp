@@ -76,7 +76,7 @@ public:
 		DIR *dir = flycast::opendir(path.c_str());
 		if (dir == nullptr) {
 			WARN_LOG(COMMON, "Cannot read directory '%s' errno 0x%x", path.c_str(), errno);
-			throw StorageException("Can't read directory " + path);
+			throw StorageException("디렉터리를 읽을 수 없습니다: " + path);
 		}
 		std::vector<FileInfo> entries;
 		while (true)
@@ -188,7 +188,7 @@ public:
 		if (flycast::stat(path.c_str(), &st) != 0) {
 			if (errno != ENOENT)
 				INFO_LOG(COMMON, "Cannot stat file '%s' errno %d", path.c_str(), errno);
-			throw StorageException("Cannot stat " + path);
+			throw StorageException("파일 정보를 가져올 수 없습니다: " + path);
 		}
 		info.isDirectory = S_ISDIR(st.st_mode);
 		info.size = st.st_size;
@@ -209,7 +209,7 @@ public:
 				// Win32 device namespace
 				UINT type = GetDriveTypeW(wname.get());
 				if (type != DRIVE_CDROM)
-					throw StorageException("Invalid device " + lpath.substr(4, 2));
+					throw StorageException("잘못된 장치: " + lpath.substr(4, 2));
 				info.isDirectory = false;
 				info.isWritable = false;
 			}
@@ -229,14 +229,14 @@ public:
 					if (error != ERROR_FILE_NOT_FOUND && error != ERROR_PATH_NOT_FOUND)
 						INFO_LOG(COMMON, "Cannot get attributes of '%s' error 0x%x", lpath.c_str(), error);
 					_set_errno(error);
-					throw StorageException("Cannot get attributes of " + lpath);
+					throw StorageException("속성을 가져올 수 없습니다: " + lpath);
 				}
 			}
 		}
 		else
 		{
 			_set_errno(EINVAL);
-			throw StorageException("Invalid file name " + path);
+			throw StorageException("잘못된 파일 이름: " + path);
 		}
 #endif
 		return info;

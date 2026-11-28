@@ -1055,7 +1055,7 @@ void OpenGLRenderer::drawOSD()
 void OpenGLRenderer::Process(TA_context* ctx)
 {
 	if (gl.gl_major < 3 && settings.platform.isNaomi2())
-		throw FlycastException("OpenGL ES 3.0+ required for Naomi 2");
+		throw FlycastException("Naomi 2를 실행하려면 OpenGL ES 3.0 이상이 필요합니다");
 
 	if (resetTextureCache) {
 		TexCache.Clear();

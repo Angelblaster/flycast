@@ -137,7 +137,7 @@ void dc_savestate(int index, const u8 *pngData, u32 pngSize)
 	if (data == nullptr)
 	{
 		WARN_LOG(SAVESTATE, "Failed to save state - could not malloc %d bytes", (int)ser.size());
-		os_notify("Save state failed - memory full", 5000);
+		os_notify("상태 저장 실패 - 메모리 부족", 5000);
     	return;
 	}
 
@@ -149,7 +149,7 @@ void dc_savestate(int index, const u8 *pngData, u32 pngSize)
 	if (f == nullptr)
 	{
 		WARN_LOG(SAVESTATE, "Failed to save state - could not open %s for writing", filename.c_str());
-		os_notify("Cannot open save file", 5000);
+		os_notify("저장 파일을 열 수 없습니다", 5000);
 		free(data);
     	return;
 	}
@@ -177,12 +177,12 @@ void dc_savestate(int index, const u8 *pngData, u32 pngSize)
 
 	free(data);
 	NOTICE_LOG(SAVESTATE, "Saved state to %s size %d", filename.c_str(), (int)ser.size());
-	os_notify("State saved", 2000);
+	os_notify("상태를 저장했습니다", 2000);
 	return;
 
 fail:
 	WARN_LOG(SAVESTATE, "Failed to save state - error writing %s", filename.c_str());
-	os_notify("Error saving state", 5000);
+	os_notify("상태 저장 중 오류가 발생했습니다", 5000);
 	if (zipFile.rawFile() != nullptr)
 		zipFile.Close();
 	else
@@ -202,7 +202,7 @@ void dc_loadstate(int index)
 	if (f == nullptr)
 	{
 		WARN_LOG(SAVESTATE, "Failed to load state - could not open %s for reading", filename.c_str());
-		os_notify("Save state not found", 2000);
+		os_notify("저장된 상태가 없습니다", 2000);
 		return;
 	}
 	SavestateHeader header;
@@ -242,7 +242,7 @@ void dc_loadstate(int index)
 	if (data == nullptr)
 	{
 		WARN_LOG(SAVESTATE, "Failed to load state - could not malloc %d bytes", total_size);
-		os_notify("Failed to load state", 5000, "Not enough memory");
+		os_notify("상태를 불러오지 못했습니다", 5000, "메모리가 부족합니다");
 		if (zipFile.rawFile() == nullptr)
 			std::fclose(f);
 		else
@@ -264,7 +264,7 @@ void dc_loadstate(int index)
 	if (read_size != total_size)
 	{
 		WARN_LOG(SAVESTATE, "Failed to load state - I/O error");
-		os_notify("Failed to load state", 5000, "I/O error");
+		os_notify("상태를 불러오지 못했습니다", 5000, "입출력 오류");
 		free(data);
 		return;
 	}
@@ -278,7 +278,7 @@ void dc_loadstate(int index)
 			WARN_LOG(SAVESTATE, "Savestate size %d but only %d bytes used", total_size, (int)deser.size());
 	} catch (const Deserializer::Exception& e) {
 		ERROR_LOG(SAVESTATE, "%s", e.what());
-		os_notify("Failed to load state", 5000, e.what());
+		os_notify("상태를 불러오지 못했습니다", 5000, e.what());
 	}
 
 	free(data);

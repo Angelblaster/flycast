@@ -93,7 +93,7 @@ Disc* OpenDisc(const std::string& path, std::vector<u8> *digest)
 			return disc;
 	}
 
-	throw FlycastException("Unknown disk format");
+	throw FlycastException("알 수 없는 디스크 형식입니다");
 }
 
 namespace gdr {
@@ -292,7 +292,7 @@ u32 Disc::ReadSectors(u32 FAD, u32 count, u8* dst, u32 fmt, bool stopOnMiss, Loa
 		{
 			if (progress->cancelled)
 				throw LoadCancelledException();
-			progress->label = "Loading...";
+			progress->label = "불러오는 중...";
 			progress->progress = (float)i / count;
 		}
 		if (!readSector(FAD, temp, &secfmt, q_subchannel, &subfmt))
@@ -366,7 +366,7 @@ namespace gdr
 void insertDisk(const std::string& path)
 {
 	if (!doDiscSwap(path))
-		throw FlycastException("This media cannot be loaded");
+		throw FlycastException("이 미디어는 불러올 수 없습니다");
 	settings.content.path = path;
 	// Drive is busy after the lid was closed
 	sns_asc = 4;

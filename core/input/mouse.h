@@ -74,15 +74,15 @@ public:
 		switch((Button)code)
 		{
 		case LEFT_BUTTON:
-			return "Left Button";
+			return "왼쪽 버튼";
 		case RIGHT_BUTTON:
-			return "Right Button";
+			return "오른쪽 버튼";
 		case MIDDLE_BUTTON:
-			return "Middle Button";
+			return "가운데 버튼";
 		case BUTTON_4:
-			return "Button 4";
+			return "버튼 4";
 		case BUTTON_5:
-			return "Button 5";
+			return "버튼 5";
 		default:
 			return nullptr;
 		}

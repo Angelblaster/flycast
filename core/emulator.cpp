@@ -580,7 +580,7 @@ void Emulator::loadGame(const char *path, LoadProgress *progress)
 			{
 				// Boot BIOS
 				if (!nvmem::loadFiles())
-					throw FlycastException("No BIOS file found in " + hostfs::getFlashSavePath("", ""));
+					throw FlycastException("BIOS 파일을 찾을 수 없습니다: " + hostfs::getFlashSavePath("", ""));
 				gdr::initDrive("");
 			}
 			else
@@ -596,7 +596,7 @@ void Emulator::loadGame(const char *path, LoadProgress *progress)
 							nvmem::loadHle();
 							NOTICE_LOG(BOOT, "Did not load BIOS, using reios");
 							if (!config::UseReios && config::UseReios.isReadOnly())
-								os_notify("This game requires a real BIOS", 15000);
+								os_notify("이 게임은 실제 BIOS가 필요합니다", 15000);
 						}
 					}
 					else
@@ -604,7 +604,7 @@ void Emulator::loadGame(const char *path, LoadProgress *progress)
 						// Content load failed. Boot the BIOS
 						settings.content.path.clear();
 						if (!nvmem::loadFiles())
-							throw FlycastException("This media cannot be loaded");
+							throw FlycastException("이 미디어는 불러올 수 없습니다");
 						gdr::initDrive("");
 					}
 				}
@@ -648,7 +648,7 @@ void Emulator::loadGame(const char *path, LoadProgress *progress)
 		cheatManager.reset(settings.content.gameId);
 		if (cheatManager.isWidescreen())
 		{
-			os_notify("Widescreen cheat activated", 2000);
+			os_notify("와이드스크린 치트가 활성화되었습니다", 2000);
 			config::ScreenStretching.override(134);	// 4:3 -> 16:9
 		}
 		// reload settings so that all settings can be overridden
@@ -673,7 +673,7 @@ void Emulator::loadGame(const char *path, LoadProgress *progress)
 				progress->label = "Waiting for debugger...";
 			else
 #endif
-				progress->label = "Starting...";
+				progress->label = "시작하는 중...";
 		}
 
 		state = Loaded;

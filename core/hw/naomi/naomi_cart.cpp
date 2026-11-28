@@ -141,7 +141,7 @@ static bool loadBios(const char *filename, Archive *child_archive, Archive *pare
 				// FIXME memory leak
 				naomi_default_eeprom = (u8 *)malloc(bios->blobs[romid].length);
 				if (naomi_default_eeprom == nullptr)
-					throw NaomiCartException("Memory allocation failed");
+					throw NaomiCartException("메모리 할당에 실패했습니다");
 
 				u32 read = file->Read(naomi_default_eeprom, bios->blobs[romid].length);
 				for (unsigned i = 0; i < bios->blobs[romid].length; i += 2)
@@ -185,7 +185,7 @@ void naomi_cart_LoadBios(const char *filename)
 	if (settings.naomi.slave)
 	{
 		if (!loadBios(filename, nullptr, nullptr, config::Region))
-			throw NaomiCartException(std::string("Error: cannot load BIOS ") + filename);
+			throw NaomiCartException(std::string("오류: BIOS를 불러올 수 없습니다: ") + filename);
 		bios_loaded = true;
 		return;
 	}
@@ -217,7 +217,7 @@ void naomi_cart_LoadBios(const char *filename)
 		{
 			// If a specific BIOS is needed for this game, fail.
 			if (game->bios != nullptr || !bios_loaded)
-				throw NaomiCartException(std::string("Error: cannot load BIOS ") + (game->bios != nullptr ? game->bios : "naomi.zip"));
+				throw NaomiCartException(std::string("오류: BIOS를 불러올 수 없습니다: ") + (game->bios != nullptr ? game->bios : "naomi.zip"));
 
 			// otherwise use the default BIOS
 		}
@@ -229,7 +229,7 @@ static void loadMameRom(const std::string& path, const std::string& fileName, Lo
 {
 	const Game *game = FindGame(fileName.c_str());
 	if (game == nullptr)
-		throw NaomiCartException("Unknown game");
+		throw NaomiCartException("알 수 없는 게임입니다");
 
 	// Open archive and parent archive if any
 	std::unique_ptr<Archive> archive(OpenArchive(path));
@@ -255,9 +255,9 @@ static void loadMameRom(const std::string& path, const std::string& fileName, Lo
 	if (archive == nullptr && parent_archive == nullptr)
 	{
 		if (game->parent_name != nullptr)
-			throw NaomiCartException(std::string("Cannot open ") + fileName + std::string(" or ") + game->parent_name);
+			throw NaomiCartException(std::string("파일을 열 수 없습니다: ") + fileName + std::string(" 또는 ") + game->parent_name);
 		else
-			throw NaomiCartException(std::string("Cannot open ") + fileName);
+			throw NaomiCartException(std::string("파일을 열 수 없습니다: ") + fileName);
 	}
 
 	// Load the BIOS
@@ -336,7 +336,7 @@ static void loadMameRom(const std::string& path, const std::string& fileName, Lo
 				u8 *dst = (u8 *)CurrentCartridge->GetPtr(game->blobs[romid].offset, len);
 				u8 *src = (u8 *)CurrentCartridge->GetPtr(game->blobs[romid].src_offset, len);
 				if (dst == nullptr || src == nullptr)
-					throw NaomiCartException("Invalid ROM");
+					throw NaomiCartException("잘못된 ROM입니다");
 				memcpy(dst, src, game->blobs[romid].length);
 				DEBUG_LOG(NAOMI, "Copied: %x bytes from %07x to %07x", game->blobs[romid].length, game->blobs[romid].src_offset, game->blobs[romid].offset);
 			}
@@ -357,7 +357,7 @@ static void loadMameRom(const std::string& path, const std::string& fileName, Lo
 					WARN_LOG(NAOMI, "%s: Cannot open %s", fileName.c_str(), game->blobs[romid].filename);
 					if (game->blobs[romid].blob_type != Eeprom)
 						// Default eeprom file is optional
-						throw NaomiCartException(std::string("Cannot find ") + game->blobs[romid].filename);
+						throw NaomiCartException(std::string("파일을 찾을 수 없습니다: ") + game->blobs[romid].filename);
 					else
 						continue;
 				}
@@ -367,7 +367,7 @@ static void loadMameRom(const std::string& path, const std::string& fileName, Lo
 						{
 							u8 *dst = (u8 *)CurrentCartridge->GetPtr(game->blobs[romid].offset, len);
 							if (dst == nullptr)
-								throw NaomiCartException(std::string("Invalid ROM: truncated ") + game->blobs[romid].filename);
+								throw NaomiCartException(std::string("잘못된 ROM: 잘린 파일: ") + game->blobs[romid].filename);
 							u32 read = file->Read(dst, game->blobs[romid].length);
 							if (config::GGPOEnable)
 								md5.add(dst, game->blobs[romid].length);
@@ -379,12 +379,12 @@ static void loadMameRom(const std::string& path, const std::string& fileName, Lo
 						{
 							u8 *buf = (u8 *)malloc(game->blobs[romid].length);
 							if (buf == nullptr)
-								throw NaomiCartException("Memory allocation failed");
+								throw NaomiCartException("메모리 할당에 실패했습니다");
 
 							u32 read = file->Read(buf, game->blobs[romid].length);
 							u16 *to = (u16 *)CurrentCartridge->GetPtr(game->blobs[romid].offset, len);
 							if (to == nullptr)
-								throw NaomiCartException(std::string("Invalid ROM: truncated ") + game->blobs[romid].filename);
+								throw NaomiCartException(std::string("잘못된 ROM: 잘린 파일: ") + game->blobs[romid].filename);
 							u16 *from = (u16 *)buf;
 							for (int i = game->blobs[romid].length / 2; --i >= 0; to++)
 								*to++ = *from++;
@@ -399,7 +399,7 @@ static void loadMameRom(const std::string& path, const std::string& fileName, Lo
 						{
 							u8 *buf = (u8 *)malloc(game->blobs[romid].length);
 							if (buf == nullptr)
-								throw NaomiCartException("Memory allocation failed");
+								throw NaomiCartException("메모리 할당에 실패했습니다");
 
 							u32 read = file->Read(buf, game->blobs[romid].length);
 							CurrentCartridge->SetKeyData(buf);
@@ -425,7 +425,7 @@ static void loadMameRom(const std::string& path, const std::string& fileName, Lo
 							{
 								naomi_default_eeprom = (u8 *)malloc(game->blobs[romid].length);
 								if (naomi_default_eeprom == nullptr)
-									throw NaomiCartException("Memory allocation failed");
+									throw NaomiCartException("메모리 할당에 실패했습니다");
 
 								u32 read = file->Read(naomi_default_eeprom, game->blobs[romid].length);
 								if (config::GGPOEnable)
@@ -477,7 +477,7 @@ static void loadDecryptedRom(const std::string& path, const std::string& fileNam
 		if (!loadBios("naomi", NULL, NULL, -1))
 		{
 			if (!bios_loaded)
-				throw FlycastException("Error: cannot load BIOS from naomi.zip");
+				throw FlycastException("오류: naomi.zip에서 BIOS를 불러올 수 없습니다");
 		}
 	}
 
@@ -493,7 +493,7 @@ static void loadDecryptedRom(const std::string& path, const std::string& fileNam
 		// LST file
 		FILE *fl = hostfs::storage().openFile(path, "r");
 		if (!fl)
-			throw FlycastException("Error: can't open " + path);
+			throw FlycastException("오류: 파일을 열 수 없습니다: " + path);
 		folder = hostfs::storage().getParentPath(path);
 
 		char t[512];
@@ -501,7 +501,7 @@ static void loadDecryptedRom(const std::string& path, const std::string& fileNam
 		if (!line)
 		{
 			std::fclose(fl);
-			throw FlycastException("Error: Invalid LST file");
+			throw FlycastException("오류: 잘못된 LST 파일입니다");
 		}
 
 		char* eon = strstr(line, "\n");
@@ -517,7 +517,7 @@ static void loadDecryptedRom(const std::string& path, const std::string& fileNam
 		if (!line)
 		{
 			std::fclose(fl);
-			throw FlycastException("Error: Invalid LST file");
+			throw FlycastException("오류: 잘못된 LST 파일입니다");
 		}
 
 		while (line)
@@ -543,7 +543,7 @@ static void loadDecryptedRom(const std::string& path, const std::string& fileNam
 		// BIN loading
 		FILE* fp = hostfs::storage().openFile(path, "rb");
 		if (fp == nullptr)
-			throw FlycastException("Error: can't open " + path);
+			throw FlycastException("오류: 파일을 열 수 없습니다: " + path);
 
 		std::fseek(fp, 0, SEEK_END);
 		u32 file_size = (u32)std::ftell(fp);
@@ -556,14 +556,14 @@ static void loadDecryptedRom(const std::string& path, const std::string& fileNam
 
 	INFO_LOG(NAOMI, "+%zd romfiles, %.2f MB set address space", files.size(), romSize / 1024.f / 1024.f);
 	if (romSize == 0)
-		throw FlycastException("Invalid empty ROM");
+		throw FlycastException("잘못된 빈 ROM입니다");
 
 	MD5Sum md5;
 
 	// Allocate space for the rom
 	u8 *romBase = (u8 *)malloc(romSize);
 	if (romBase == nullptr)
-		throw FlycastException("Out of memory");
+		throw FlycastException("메모리가 부족합니다");
 
 	bool load_error = false;
 
@@ -614,7 +614,7 @@ static void loadDecryptedRom(const std::string& path, const std::string& fileNam
 	if (load_error)
 	{
 		free(romBase);
-		throw FlycastException("Error: Failed to load BIN/DAT file");
+		throw FlycastException("오류: BIN/DAT 파일을 불러오지 못했습니다");
 	}
 	if (config::GGPOEnable)
 		md5.getDigest(settings.network.md5.game);
@@ -836,7 +836,7 @@ Cartridge::Cartridge(u32 size)
 {
 	RomPtr = (u8 *)malloc(size);
 	if (RomPtr == nullptr)
-		throw NaomiCartException("Memory allocation failed");
+		throw NaomiCartException("메모리 할당에 실패했습니다");
 	RomSize = size;
 	if (size != 0)
 		memset(RomPtr, 0xFF, RomSize);

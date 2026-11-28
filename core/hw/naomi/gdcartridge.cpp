@@ -520,7 +520,7 @@ void GDCartridge::device_start(LoadProgress *progress, std::vector<u8> *digest)
 				}
 			}
 			if (gdrom == nullptr)
-				throw NaomiCartException("Naomi GDROM: Cannot open " + gdrom_path + ".chd");
+				throw NaomiCartException("Naomi GDROM: 파일을 열 수 없습니다: " + gdrom_path + ".chd");
 		}
 
 		// primary volume descriptor
@@ -593,7 +593,7 @@ void GDCartridge::device_start(LoadProgress *progress, std::vector<u8> *digest)
 				;
 			dimm_data = (u8 *)malloc(dimm_data_size);
 			if (dimm_data == nullptr)
-				throw NaomiCartException("Memory allocation failed");
+				throw NaomiCartException("메모리 할당에 실패했습니다");
 			if (dimm_data_size != file_rounded_size)
 				memset(dimm_data + file_rounded_size, 0, dimm_data_size - file_rounded_size);
 
@@ -605,7 +605,7 @@ void GDCartridge::device_start(LoadProgress *progress, std::vector<u8> *digest)
 		}
 
 		if (!dimm_data)
-			throw NaomiCartException("Naomi GDROM: Could not find the file to decrypt.");
+			throw NaomiCartException("Naomi GDROM: 복호화할 파일을 찾을 수 없습니다.");
 	}
 }
 

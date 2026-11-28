@@ -512,16 +512,16 @@ public:
 				{ "rightstick", "R3" },
 				{ "leftshoulder", "L1" },
 				{ "rightshoulder", "R1" },
-				{ "dpup", "DPad Up" },
-				{ "dpdown", "DPad Down" },
-				{ "dpleft", "DPad Left" },
-				{ "dpright", "DPad Right" },
-				{ "misc1", "Misc" },
-				{ "paddle1", "Paddle 1" },
-				{ "paddle2", "Paddle 2" },
-				{ "paddle3", "Paddle 3" },
-				{ "paddle4", "Paddle 4" },
-				{ "touchpad", "Touchpad" },
+				{ "dpup", "방향키 위" },
+				{ "dpdown", "방향키 아래" },
+				{ "dpleft", "방향키 왼쪽" },
+				{ "dpright", "방향키 오른쪽" },
+				{ "misc1", "기타" },
+				{ "paddle1", "패들 1" },
+				{ "paddle2", "패들 2" },
+				{ "paddle3", "패들 3" },
+				{ "paddle4", "패들 4" },
+				{ "touchpad", "터치패드" },
 		};
 		if (sdl_controller != nullptr)
 			for (SDL_GameControllerButton button = SDL_CONTROLLER_BUTTON_A; button < SDL_CONTROLLER_BUTTON_MAX; button = (SDL_GameControllerButton)(button + 1))
@@ -545,19 +545,19 @@ public:
 					{
 					case 0:
 						hat = SDL_HAT_UP;
-						name =  "DPad Up";
+						name =  "방향키 위";
 						break;
 					case 1:
 						hat = SDL_HAT_DOWN;
-						name =  "DPad Down";
+						name =  "방향키 아래";
 						break;
 					case 2:
 						hat = SDL_HAT_LEFT;
-						name =  "DPad Left";
+						name =  "방향키 왼쪽";
 						break;
 					case 3:
 						hat = SDL_HAT_RIGHT;
-						name =  "DPad Right";
+						name =  "방향키 오른쪽";
 						break;
 					default:
 						hat = 0;
@@ -579,10 +579,10 @@ public:
 			const char *label;
 		} axesTable[] =
 		{
-				{ "leftx", "Left Stick X" },
-				{ "lefty", "Left Stick Y" },
-				{ "rightx", "Right Stick X" },
-				{ "righty", "Right Stick Y" },
+				{ "leftx", "왼쪽 스틱 X" },
+				{ "lefty", "왼쪽 스틱 Y" },
+				{ "rightx", "오른쪽 스틱 X" },
+				{ "righty", "오른쪽 스틱 Y" },
 				{ "lefttrigger", "L2" },
 				{ "righttrigger", "R2" },
 		};

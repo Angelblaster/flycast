@@ -484,7 +484,7 @@ static void midiReceiver(u8 data)
 				haptic::stopAll(0);
 				if (calibrating) {
 					calibrating = false;
-					os_notify("Calibration done", 2000);
+					os_notify("보정 완료", 2000);
 				}
 			}
 			else if (midiTxBuf[2] == 1) {
@@ -556,7 +556,7 @@ static void midiReceiver(u8 data)
 
 		case 0x7f:
 			// FIXME also set when entering the service menu (kingrt66)
-			os_notify("Calibrating the wheel. Keep it centered.", 10000);
+			os_notify("핸들을 보정하는 중입니다. 가운데에 둔 채로 기다려 주세요.", 10000);
 			calibrating = true;
 			haptic::setSpring(0, 0.8f, 1.f);
 			position = 8192.f;
@@ -704,7 +704,7 @@ struct DriveSimPipe : public SerialPort::Pipe
 				if (!config::NetworkOutput)
 				{
 					char message[16];
-					snprintf(message, sizeof(message), "Speed: %3d", speed);
+					snprintf(message, sizeof(message), "속도: %3d", speed);
 					os_notify(message, 1000);
 				}
 			}

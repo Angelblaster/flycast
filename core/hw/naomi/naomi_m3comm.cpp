@@ -72,7 +72,7 @@ void NaomiM3Comm::closeNetwork()
 
 void NaomiM3Comm::connectNetwork()
 {
-	os_notify("Network started", 5000);
+	os_notify("네트워크가 시작되었습니다", 5000);
 	packet_number = 0;
 	slot_count = naomiNetwork.getSlotCount();
 	slot_id = naomiNetwork.getSlotId();

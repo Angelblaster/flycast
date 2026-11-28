@@ -314,3 +314,7 @@ private:
 };
 
 std::string middleEllipsis(const std::string& s, float width);
+
+// Korean display name for strings that are also used internally
+// (input device names, RetroAchievements categories). Unknown names are returned unchanged.
+std::string koDisplayName(const std::string& name);

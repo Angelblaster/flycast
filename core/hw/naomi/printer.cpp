@@ -853,7 +853,7 @@ private:
 				const bool success = bitmapWriter->save(s);
 				bitmapWriter.reset();
 				if (success) {
-					os_notify("Print out saved", 5000, s.c_str());
+					os_notify("인쇄물을 저장했습니다", 5000, s.c_str());
 					NOTICE_LOG(NAOMI, "%s", s.c_str());
 				}
 			}

@@ -9,7 +9,7 @@ class NullAudioBackend : public AudioBackend
 
 public:
 	NullAudioBackend()
-		: AudioBackend("null", "No Audio") {}
+		: AudioBackend("null", "오디오 없음") {}
 
 	bool init() override
 	{

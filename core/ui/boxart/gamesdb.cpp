@@ -135,7 +135,7 @@ void TheGamesDb::fetchPlatforms()
 		} catch (const json::exception& e) {
 		}
 	};
-	getPlatformId("Dreamcast");
+	getPlatformId("드림캐스트");
 	getPlatformId("Arcade");
 	if (dreamcastPlatformId == 0 || arcadePlatformId == 0)
 		throw std::runtime_error("can't find dreamcast or arcade platform id");

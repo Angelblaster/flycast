@@ -65,7 +65,7 @@ namespace hostfs
 
 void saveScreenshot(const std::string& name, const std::vector<u8>& data)
 {
-	throw FlycastException("Not supported on Switch");
+	throw FlycastException("스위치에서는 지원하지 않습니다");
 }
 
 }

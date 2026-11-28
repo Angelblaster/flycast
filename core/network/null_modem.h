@@ -179,7 +179,7 @@ private:
 						inet_ntop(AF_INET, &addr.sin_addr, name, sizeof(name));
 						std::string s(name);
 						s += ":" + std::to_string(htons(addr.sin_port));
-						os_notify("Network connected", 5000, s.c_str());
+						os_notify("네트워크에 연결되었습니다", 5000, s.c_str());
 					}
 				}
 			}

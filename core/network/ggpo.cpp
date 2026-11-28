@@ -216,24 +216,24 @@ static bool on_event(GGPOEvent *info)
 	switch (info->code) {
 	case GGPO_EVENTCODE_CONNECTED_TO_PEER:
 		INFO_LOG(NETWORK, "Connected to peer %d", info->u.connected.player);
-		os_notify("Connected to peer", 2000);
+		os_notify("상대와 연결되었습니다", 2000);
 		break;
 	case GGPO_EVENTCODE_SYNCHRONIZING_WITH_PEER:
 		INFO_LOG(NETWORK, "Synchronizing with peer %d", info->u.synchronizing.player);
-		os_notify("Synchronizing with peer", 2000);
+		os_notify("상대와 동기화하는 중", 2000);
 		break;
 	case GGPO_EVENTCODE_SYNCHRONIZED_WITH_PEER:
 		INFO_LOG(NETWORK, "Synchronized with peer %d", info->u.synchronized.player);
-		os_notify("Synchronized with peer", 2000);
+		os_notify("상대와 동기화되었습니다", 2000);
 		break;
 	case GGPO_EVENTCODE_RUNNING:
 		INFO_LOG(NETWORK, "Running");
-		os_notify("Running", 2000);
+		os_notify("실행 중", 2000);
 		synchronized = true;
 		break;
 	case GGPO_EVENTCODE_DISCONNECTED_FROM_PEER:
 		INFO_LOG(NETWORK, "Disconnected from peer %d", info->u.disconnected.player);
-		throw FlycastException("Disconnected from peer");
+		throw FlycastException("상대와 연결이 끊어졌습니다");
 		break;
 	case GGPO_EVENTCODE_TIMESYNC:
 		INFO_LOG(NETWORK, "Timesync: %d frames ahead", info->u.timesync.frames_ahead);
@@ -242,11 +242,11 @@ static bool on_event(GGPOEvent *info)
 		break;
 	case GGPO_EVENTCODE_CONNECTION_INTERRUPTED:
 		INFO_LOG(NETWORK, "Connection interrupted with player %d", info->u.connection_interrupted.player);
-		os_notify("Connection interrupted", 2000);
+		os_notify("연결이 중단되었습니다", 2000);
 		break;
 	case GGPO_EVENTCODE_CONNECTION_RESUMED:
 		INFO_LOG(NETWORK, "Connection resumed with player %d", info->u.connection_resumed.player);
-		os_notify("Connection resumed", 2000);
+		os_notify("연결이 재개되었습니다", 2000);
 		break;
 	}
 	return true;
@@ -488,7 +488,7 @@ void startSession(int localPort, int localPlayerNum)
 	{
 		WARN_LOG(NETWORK, "GGPO start sync session failed: %d", result);
 		ggpoSession = nullptr;
-		throw FlycastException("GGPO start sync session failed");
+		throw FlycastException("GGPO 동기화 세션을 시작하지 못했습니다");
 	}
 	ggpo_idle(ggpoSession, 0);
 	ggpo::localPlayerNum = localPlayerNum;
@@ -551,7 +551,7 @@ void startSession(int localPort, int localPlayerNum)
 	{
 		WARN_LOG(NETWORK, "GGPO start session failed: %d", result);
 		ggpoSession = nullptr;
-		throw FlycastException("GGPO network initialization failed");
+		throw FlycastException("GGPO 네트워크 초기화에 실패했습니다");
 	}
 
 	// automatically disconnect clients after 3000 ms and start our count-down timer
@@ -567,7 +567,7 @@ void startSession(int localPort, int localPlayerNum)
 	{
 		WARN_LOG(NETWORK, "GGPO cannot add local player: %d", result);
 		stopSession();
-		throw FlycastException("GGPO cannot add local player");
+		throw FlycastException("GGPO: 로컬 플레이어를 추가할 수 없습니다");
 	}
 	ggpo_set_frame_delay(ggpoSession, localPlayer, config::GGPODelay.get());
 
@@ -596,7 +596,7 @@ void startSession(int localPort, int localPlayerNum)
 	{
 		WARN_LOG(NETWORK, "GGPO cannot add remote player: %d", result);
 		stopSession();
-		throw FlycastException("GGPO cannot add remote player");
+		throw FlycastException("GGPO: 원격 플레이어를 추가할 수 없습니다");
 	}
 	DEBUG_LOG(NETWORK, "GGPO session started");
 #endif
@@ -632,7 +632,7 @@ void getInput(MapleInputState inputState[4])
 	if (error != GGPO_OK)
 	{
 		stopSession();
-		throw FlycastException("GGPO error");
+		throw FlycastException("GGPO 오류");
 	}
 
 	for (int player = 0; player < MAX_PLAYERS; player++)
@@ -698,9 +698,9 @@ bool nextFrame()
 	{
 		stopSession();
 		if (error == GGPO_ERRORCODE_INPUT_SIZE_DIFF)
-			throw FlycastException("GGPO analog settings are different from peer");
+			throw FlycastException("GGPO 아날로그 설정이 상대와 다릅니다");
 		else
-			throw FlycastException("GGPO error");
+			throw FlycastException("GGPO 오류");
 	}
 
 	// may call save_game_state
@@ -753,7 +753,7 @@ bool nextFrame()
 		{
 			WARN_LOG(NETWORK, "ggpo_add_local_input failed %d", error);
 			stopSession();
-			throw FlycastException("GGPO error");
+			throw FlycastException("GGPO 오류");
 		}
 		DEBUG_LOG(NETWORK, "ggpo_add_local_input prediction barrier reached");
 		std::this_thread::sleep_for(std::chrono::milliseconds(5));
@@ -761,7 +761,7 @@ bool nextFrame()
 		if (error != GGPO_OK)
 		{
 			stopSession();
-			throw FlycastException("GGPO error");
+			throw FlycastException("GGPO 오류");
 		}
 	} while (active());
 #ifdef SYNC_TEST
@@ -814,11 +814,11 @@ std::future<bool> startNetwork()
 					break;
 				GGPOErrorCode result = ggpo_idle(ggpoSession, 0);
 				if (result == GGPO_ERRORCODE_VERIFICATION_ERROR)
-					throw FlycastException("Peer verification failed");
+					throw FlycastException("상대 확인에 실패했습니다");
 				else if (result != GGPO_OK)
 				{
 					WARN_LOG(NETWORK, "ggpo_idle failed %d", result);
-					throw FlycastException("GGPO error");
+					throw FlycastException("GGPO 오류");
 				}
 			}
 			std::this_thread::sleep_for(std::chrono::milliseconds(20));

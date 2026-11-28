@@ -69,7 +69,7 @@ void mainui_init()
 {
 	if (!rend_init_renderer()) {
 		ERROR_LOG(RENDERER, "Renderer initialization failed");
-		gui_error("Renderer initialization failed.\nPlease select a different graphics API");
+		gui_error("렌더러 초기화에 실패했습니다.\n다른 그래픽 API를 선택해 주세요");
 	}
 }
 
