@@ -5,6 +5,7 @@ on:
     branches-ignore:
       - 'l10n_**'
   pull_request:
+  workflow_dispatch:
 
 jobs:
   build:
@@ -16,7 +17,6 @@ jobs:
       matrix:
         config:
           - {name: standalone, destDir: switch}
-          - {name: libretro, cmakeArgs: -DLIBRETRO=ON}
 
     steps:
       - name: Set up build environment
@@ -31,6 +31,10 @@ jobs:
 
       - name: Mark git repository as safe
         run: git config --global --add safe.directory $PWD
+
+      - name: Restore v2.7 tag for the version string (fork only)
+        if: github.repository != 'flyinghead/flycast'
+        run: git rev-parse -q --verify refs/tags/v2.7 >/dev/null || git tag v2.7 5aa091fde632fb332c8d8c34e280d62dc951954c
 
       - uses: actions/cache@v5
         with:
@@ -56,6 +60,7 @@ jobs:
 
       - name: Setup Rclone
         uses: AnimMouse/setup-rclone@v1
+        if: github.repository == 'flyinghead/flycast' && github.event_name == 'push' && matrix.config.destDir != ''
         with:
           rclone_config: ${{ secrets.RCLONE_CONFIG }}
           version: v1.69.1
